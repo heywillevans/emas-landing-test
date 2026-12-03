@@ -1,0 +1,2438 @@
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
+/* GoHighLevel host container resets */
+html:has(.emas-lp),
+body:has(.emas-lp) {
+  background: #0A0A0A !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow-x: clip !important;
+}
+body:has(.emas-lp) section:has(.emas-lp),
+body:has(.emas-lp) .section:has(.emas-lp),
+body:has(.emas-lp) .row:has(.emas-lp),
+body:has(.emas-lp) .col:has(.emas-lp),
+body:has(.emas-lp) .inner:has(.emas-lp),
+body:has(.emas-lp) .c-section:has(.emas-lp),
+body:has(.emas-lp) .c-row:has(.emas-lp),
+body:has(.emas-lp) .c-column:has(.emas-lp),
+body:has(.emas-lp) .c-wrapper:has(.emas-lp),
+body:has(.emas-lp) .hl_page-preview:has(.emas-lp),
+body:has(.emas-lp) .fullSection:has(.emas-lp),
+body:has(.emas-lp) [class*="section-"]:has(.emas-lp),
+body:has(.emas-lp) [class*="row-"]:has(.emas-lp),
+body:has(.emas-lp) [class*="col-"]:has(.emas-lp),
+body:has(.emas-lp) .custom-code:has(.emas-lp),
+body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
+  background: #0A0A0A !important;
+  background-image: none !important;
+  padding: 0 !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  max-width: none !important;
+  width: 100% !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.emas-lp {
+  --pink: #E1087E;
+  --pink-bright: #FF3BA3;
+  --pink-hover: #C4076E;
+  --pink-soft: rgba(225, 8, 126, 0.14);
+  --pink-subtle: rgba(225, 8, 126, 0.07);
+  --pink-border: rgba(225, 8, 126, 0.34);
+  --ink: #0A0A0A;
+  --band: #141414;
+  --surface: #141414;
+  --surface-elevated: #1A1A1A;
+  --text: #E8E8E8;
+  --white: #FFFFFF;
+  --muted: #A0A0A0;
+  --dim: #707070;
+  --line: #2A2A2A;
+  --radius: 12px;
+  --radius-lg: 16px;
+  --max: 1200px;
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  background: var(--ink);
+  color: var(--text);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  font-synthesis: none;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+.emas-lp *,
+.emas-lp *::before,
+.emas-lp *::after {
+  box-sizing: border-box;
+}
+
+.emas-lp h1,
+.emas-lp h2,
+.emas-lp h3,
+.emas-lp h4,
+.emas-lp p,
+.emas-lp figure {
+  margin: 0;
+}
+
+.emas-lp h1,
+.emas-lp h2,
+.emas-lp h3,
+.emas-lp .we-stack-today-amt {
+  font-family: "Bricolage Grotesque", "Inter", sans-serif;
+}
+
+.emas-lp img,
+.emas-lp video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 0;
+}
+
+.emas-lp a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* =========================================================
+   AMBIENT ARCHITECTURAL GRID + PINK SHEEN
+   ========================================================= */
+.emas-lp .we-bg-grid {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.032) 1px, transparent 1px);
+  background-size: 52px 52px;
+  animation: we-grid-drift 28s linear infinite;
+}
+
+.emas-lp .we-bg-sheen {
+  position: fixed;
+  top: -35%;
+  left: -15%;
+  width: 130%;
+  height: 160%;
+  pointer-events: none;
+  z-index: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 34%,
+    rgba(225, 8, 126, 0.055) 48%,
+    rgba(255, 59, 163, 0.03) 54%,
+    transparent 68%
+  );
+  transform: rotate(-12deg);
+}
+
+@keyframes we-grid-drift {
+  from { background-position: 0 0; }
+  to { background-position: 52px 52px; }
+}
+
+@keyframes we-mail-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+    filter: drop-shadow(0 0 6px rgba(225, 8, 126, 0.85));
+  }
+  50% {
+    opacity: 0.72;
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 12px rgba(255, 59, 163, 1));
+  }
+}
+
+@keyframes we-dot-pulse {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(255, 59, 163, 0.7);
+  }
+  50% {
+    opacity: 0.75;
+    box-shadow: 0 0 0 6px rgba(255, 59, 163, 0);
+  }
+}
+
+/* =========================================================
+   TOP COHORT SCARCITY BAR
+   ========================================================= */
+.emas-lp .we-cohort-bar {
+  position: relative;
+  z-index: 2;
+  background: linear-gradient(90deg, rgba(225, 8, 126, 0.14) 0%, rgba(18, 12, 16, 0.96) 50%, rgba(225, 8, 126, 0.14) 100%);
+  border-bottom: 1px solid rgba(225, 8, 126, 0.34);
+  padding: 12px 18px;
+}
+
+.emas-lp .we-cohort-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 14px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #F5D0E5;
+  text-align: center;
+}
+
+.emas-lp .we-cohort-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--pink-bright);
+  flex: 0 0 auto;
+  animation: we-dot-pulse 2s ease-in-out infinite;
+}
+
+.emas-lp .we-cohort-sep {
+  color: rgba(255, 59, 163, 0.55);
+}
+
+.emas-lp .we-cohort-highlight {
+  color: var(--white);
+  font-weight: 600;
+}
+
+/* =========================================================
+   LAYOUT PRIMITIVES & SECTION BANDS
+   ========================================================= */
+.emas-lp .we-layer {
+  position: relative;
+  z-index: 1;
+}
+
+.emas-lp .we-wrap {
+  width: min(var(--max), 100%);
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+.emas-lp .we-band-dark {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+}
+
+.emas-lp .we-band-solid {
+  position: relative;
+  z-index: 1;
+  background: var(--band);
+}
+
+.emas-lp .we-band-solid::before,
+.emas-lp .we-band-solid::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(225, 8, 126, 0.28) 25%,
+    rgba(225, 8, 126, 0.45) 50%,
+    rgba(225, 8, 126, 0.28) 75%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+.emas-lp .we-band-solid::before { top: 0; }
+.emas-lp .we-band-solid::after { bottom: 0; }
+
+.emas-lp .we-section-head {
+  text-align: center;
+  max-width: 820px;
+  margin: 0 auto 60px;
+}
+
+.emas-lp .we-mono-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pink-bright);
+  margin-bottom: 18px;
+}
+
+.emas-lp .we-mono-tag::before {
+  content: "";
+  width: 18px;
+  height: 1.5px;
+  background: var(--pink);
+  border-radius: 2px;
+}
+
+.emas-lp h2 {
+  font-size: clamp(32px, 4.4vw, 50px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  text-wrap: balance;
+  color: var(--white);
+  text-align: center;
+}
+
+.emas-lp .we-subhead {
+  margin: 20px auto 0;
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--muted);
+  max-width: 700px;
+  text-wrap: pretty;
+}
+
+.emas-lp .we-subhead strong {
+  color: var(--white);
+  font-weight: 600;
+}
+
+/* =========================================================
+   HERO SECTION
+   ========================================================= */
+.emas-lp .we-hero {
+  position: relative;
+  z-index: 1;
+  padding: 64px 0 104px;
+  text-align: center;
+  background:
+    radial-gradient(ellipse 68% 42% at 50% 0%, rgba(225, 8, 126, 0.22) 0%, rgba(225, 8, 126, 0.06) 44%, transparent 74%);
+}
+
+.emas-lp .we-hero-copy {
+  max-width: 1000px;
+  margin: 0 auto 44px;
+}
+
+.emas-lp .we-eyebrow-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 20px;
+  border-radius: 999px;
+  background: rgba(225, 8, 126, 0.1);
+  border: 1px solid rgba(225, 8, 126, 0.36);
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #F7C7E0;
+  margin: 0 auto 24px;
+  box-shadow: 0 0 28px rgba(225, 8, 126, 0.16);
+}
+
+.emas-lp .we-pulse-mail {
+  width: 16px;
+  height: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--pink-bright);
+  flex: 0 0 auto;
+  animation: we-mail-pulse 2.2s ease-in-out infinite;
+}
+
+.emas-lp .we-pulse-mail svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.emas-lp .we-hero h1 {
+  font-size: clamp(36px, 5vw, 62px);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+  color: var(--white);
+  margin: 0 auto 24px;
+  max-width: 24ch;
+  text-wrap: balance;
+}
+
+.emas-lp .we-accent-grad {
+  background: linear-gradient(95deg, #FF4DAE 0%, #E1087E 65%, #FF2A9D 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  white-space: nowrap;
+}
+
+.emas-lp .we-hero-lead {
+  font-size: clamp(17px, 1.9vw, 20px);
+  font-weight: 400;
+  color: var(--muted);
+  line-height: 1.72;
+  max-width: 740px;
+  margin: 0 auto;
+  text-wrap: pretty;
+}
+
+.emas-lp .we-hero-lead strong {
+  color: var(--white);
+  font-weight: 600;
+}
+
+/* Flagship VSL Frame */
+.emas-lp .we-vsl-shell {
+  position: relative;
+  max-width: 960px;
+  margin: 0 auto 52px;
+  padding: 8px;
+  border-radius: 22px;
+  background: linear-gradient(
+    155deg,
+    rgba(225, 8, 126, 0.48) 0%,
+    rgba(225, 8, 126, 0.14) 36%,
+    rgba(42, 42, 42, 0.85) 100%
+  );
+  box-shadow:
+    0 28px 90px -18px rgba(225, 8, 126, 0.28),
+    0 24px 60px rgba(0, 0, 0, 0.75);
+}
+
+.emas-lp .we-vsl {
+  position: relative;
+  background: #000;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border-radius: 15px;
+}
+
+.emas-lp .we-vsl video,
+.emas-lp .we-review-stage video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #000;
+}
+
+/* Primary CTA Block */
+.emas-lp .we-cta-block {
+  text-align: center;
+}
+
+.emas-lp .we-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #F0168C 0%, var(--pink) 58%, #C4076E 100%);
+  color: var(--white);
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  padding: 18px 40px;
+  border-radius: var(--radius);
+  line-height: 1.2;
+  border: 1px solid rgba(255, 130, 198, 0.32);
+  cursor: pointer;
+  text-align: center;
+  max-width: 100%;
+  text-decoration: none;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    0 10px 30px rgba(225, 8, 126, 0.36);
+  transition: transform 0.28s var(--ease), box-shadow 0.28s var(--ease), background 0.28s var(--ease);
+}
+
+.emas-lp .we-cta .we-cta-arrow {
+  display: inline-block;
+  transition: transform 0.28s var(--ease);
+}
+
+.emas-lp .we-cta:hover,
+.emas-lp .we-cta:focus-visible {
+  background: linear-gradient(135deg, #FF2A9D 0%, var(--pink) 62%, var(--pink-hover) 100%);
+  color: var(--white);
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 16px 40px rgba(225, 8, 126, 0.5);
+  outline: none;
+}
+
+.emas-lp .we-cta:hover .we-cta-arrow {
+  transform: translateX(4px);
+}
+
+.emas-lp .we-cta-note {
+  margin: 16px auto 0;
+  max-width: 680px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.65;
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* =========================================================
+   SECTION 2: THE MIRROR (THE REAL BOTTLENECK)
+   ========================================================= */
+.emas-lp .we-mirror {
+  padding: 112px 0;
+}
+
+.emas-lp .we-mirror-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 1120px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.emas-lp .we-mirror-card {
+  background: #0D0D0E;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.28s var(--ease), border-color 0.28s var(--ease), box-shadow 0.28s var(--ease);
+}
+
+.emas-lp .we-mirror-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(225, 8, 126, 0.5);
+  box-shadow: 0 18px 44px rgba(225, 8, 126, 0.12);
+}
+
+.emas-lp .we-mirror-num {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pink-bright);
+}
+
+.emas-lp .we-mirror-card h3 {
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+  color: var(--white);
+}
+
+.emas-lp .we-mirror-card p {
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+/* Signature left-border callout bar in FlowCandy Pink */
+.emas-lp .we-callout-bar {
+  max-width: 1120px;
+  margin: 28px auto 0;
+  padding: 24px 32px;
+  border-radius: var(--radius);
+  background: linear-gradient(90deg, rgba(225, 8, 126, 0.13) 0%, rgba(225, 8, 126, 0.04) 100%);
+  border: 1px solid rgba(225, 8, 126, 0.24);
+  border-left: 4px solid var(--pink);
+  text-align: center;
+}
+
+.emas-lp .we-callout-bar p {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--white);
+}
+
+.emas-lp .we-callout-bar .we-pink-num {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  color: var(--pink-bright);
+  font-weight: 600;
+}
+
+/* =========================================================
+   SECTION 3: HERE'S WHAT YOU'RE JOINING + TRAJECTORY
+   ========================================================= */
+.emas-lp .we-story {
+  padding: 112px 0;
+}
+
+.emas-lp .we-join-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1120px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.emas-lp .we-join-card {
+  position: relative;
+  background: #121213;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  text-align: left;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s var(--ease), border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+
+.emas-lp .we-join-card.we-join-card-accent {
+  background: linear-gradient(145deg, #160E13 0%, #111112 68%, rgba(225, 8, 126, 0.09) 100%);
+  border-color: rgba(225, 8, 126, 0.32);
+}
+
+.emas-lp .we-join-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--pink);
+  box-shadow: 0 18px 48px rgba(225, 8, 126, 0.14);
+}
+
+.emas-lp .we-join-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.emas-lp .we-join-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--pink-soft);
+  border: 1px solid rgba(225, 8, 126, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+
+.emas-lp .we-join-icon svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+.emas-lp .we-card-label {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pink-bright);
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: rgba(225, 8, 126, 0.1);
+  border: 1px solid rgba(225, 8, 126, 0.22);
+}
+
+.emas-lp .we-join-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+  margin: 0 0 10px;
+  color: var(--white);
+}
+
+.emas-lp .we-join-card p {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+/* First -> Next -> Then Trajectory Strip */
+.emas-lp .we-trajectory {
+  max-width: 1120px;
+  margin: 32px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.emas-lp .we-traj-step {
+  background: #121213;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--pink);
+  border-radius: var(--radius);
+  padding: 24px 24px 26px;
+  text-align: left;
+}
+
+.emas-lp .we-traj-kicker {
+  display: inline-block;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pink-bright);
+  margin-bottom: 10px;
+}
+
+.emas-lp .we-traj-step h3 {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  color: var(--white);
+  margin-bottom: 8px;
+}
+
+.emas-lp .we-traj-step p {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* =========================================================
+   SECTION 4: HERE'S THE 6-WEEK PLAN (Vertical Timeline)
+   ========================================================= */
+.emas-lp .we-journey {
+  padding: 120px 0;
+}
+
+.emas-lp .we-timeline {
+  position: relative;
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.emas-lp .we-step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.emas-lp .we-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 64px;
+  bottom: -28px;
+  left: 31px;
+  width: 2px;
+  background: linear-gradient(
+    180deg,
+    var(--pink) 0%,
+    rgba(225, 8, 126, 0.32) 100%
+  );
+  pointer-events: none;
+}
+
+.emas-lp .we-step-node {
+  position: relative;
+  z-index: 2;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #140B10;
+  border: 2px solid var(--pink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--pink-bright);
+  box-shadow: 0 0 0 6px var(--band), 0 0 24px rgba(225, 8, 126, 0.25);
+  transition: transform 0.28s var(--ease), background 0.28s var(--ease), color 0.28s var(--ease), box-shadow 0.28s var(--ease);
+}
+
+.emas-lp .we-step:hover .we-step-node {
+  background: var(--pink);
+  color: var(--white);
+  transform: scale(1.08);
+  box-shadow: 0 0 0 6px var(--band), 0 0 32px rgba(225, 8, 126, 0.55);
+}
+
+.emas-lp .we-step-body {
+  background: linear-gradient(145deg, #0E0E10 0%, #0A0A0B 100%);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 32px 36px;
+  text-align: left;
+  transition: transform 0.28s var(--ease), border-color 0.28s var(--ease), box-shadow 0.28s var(--ease);
+}
+
+.emas-lp .we-step:hover .we-step-body {
+  transform: translateX(4px);
+  border-color: rgba(225, 8, 126, 0.55);
+  box-shadow: 0 16px 40px rgba(225, 8, 126, 0.12);
+}
+
+.emas-lp .we-step-label {
+  display: inline-block;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pink-bright);
+  margin: 0 0 10px;
+}
+
+.emas-lp .we-step h3 {
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  margin: 0 0 10px;
+  color: var(--white);
+}
+
+.emas-lp .we-step p {
+  font-size: 16.5px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.emas-lp .we-journey-cta {
+  margin-top: 56px;
+}
+
+/* =========================================================
+   SECTION 5: WHAT'S INCLUDED + BONUSES
+   ========================================================= */
+.emas-lp .we-included {
+  padding: 120px 0;
+  text-align: center;
+}
+
+.emas-lp .we-included-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+.emas-lp .we-included-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
+  background: #121213;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  text-align: left;
+  transition: transform 0.3s var(--ease), border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+
+.emas-lp .we-included-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(225, 8, 126, 0.55);
+  box-shadow: 0 20px 48px rgba(225, 8, 126, 0.14);
+}
+
+.emas-lp .we-included-media {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #000;
+}
+
+.emas-lp .we-included-media img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.45s var(--ease);
+}
+
+.emas-lp .we-included-card:hover .we-included-media img {
+  transform: scale(1.02);
+}
+
+.emas-lp .we-included-meta {
+  padding: 20px 6px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1 1 auto;
+}
+
+.emas-lp .we-included-idx {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pink-bright);
+}
+
+.emas-lp .we-included-card p {
+  font-size: 17px;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* Included + Fast-Action Bonus Cards */
+.emas-lp .we-bonus-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 32px;
+  text-align: left;
+}
+
+.emas-lp .we-bonus-card {
+  background: linear-gradient(145deg, #160D12 0%, #101012 75%);
+  border: 1px solid rgba(225, 8, 126, 0.42);
+  border-radius: var(--radius-lg);
+  padding: 30px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.emas-lp .we-bonus-badge {
+  align-self: flex-start;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--white);
+  background: var(--pink);
+  padding: 5px 11px;
+  border-radius: 6px;
+  margin-bottom: 4px;
+}
+
+.emas-lp .we-bonus-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--white);
+  line-height: 1.25;
+}
+
+.emas-lp .we-bonus-card p {
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+/* =========================================================
+   SECTION 6: WHAT MEMBERS SAY (Videos + Sharp Win Proof)
+   ========================================================= */
+.emas-lp .we-reviews {
+  padding: 120px 0;
+  text-align: center;
+}
+
+.emas-lp .we-reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  max-width: 1160px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.emas-lp .we-review-card {
+  background: #0D0D0E;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 12px;
+  transition: border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+
+.emas-lp .we-review-card:hover {
+  border-color: rgba(225, 8, 126, 0.55);
+  box-shadow: 0 18px 44px rgba(225, 8, 126, 0.14);
+}
+
+.emas-lp .we-review-stage {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #000;
+  border-radius: 10px;
+}
+
+.emas-lp .we-wins-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 64px auto 32px;
+  max-width: 1160px;
+}
+
+.emas-lp .we-wins-divider::before,
+.emas-lp .we-wins-divider::after {
+  content: "";
+  flex: 1 1 auto;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(225, 8, 126, 0.3), transparent);
+}
+
+.emas-lp .we-wins-divider span {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pink-bright);
+  white-space: nowrap;
+}
+
+.emas-lp .we-wins-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1160px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.emas-lp .we-win-card {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  background: #0D0D0E;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  cursor: zoom-in;
+  transition: transform 0.28s var(--ease), border-color 0.28s var(--ease), box-shadow 0.28s var(--ease);
+}
+
+.emas-lp .we-win-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--pink);
+  box-shadow: 0 18px 42px rgba(225, 8, 126, 0.16);
+}
+
+.emas-lp .we-win-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  filter: none;
+  opacity: 1;
+  transform: none;
+  image-rendering: auto;
+}
+
+/* =========================================================
+   SECTION 7: WHO THIS IS FOR / NOT FOR (FILTER)
+   ========================================================= */
+.emas-lp .we-fit {
+  padding: 112px 0;
+}
+
+.emas-lp .we-fit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1040px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.emas-lp .we-fit-card {
+  background: #121213;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.emas-lp .we-fit-card.we-fit-yes {
+  background: linear-gradient(145deg, #160D12 0%, #111112 72%);
+  border-color: rgba(225, 8, 126, 0.45);
+}
+
+.emas-lp .we-fit-card h3 {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--white);
+}
+
+.emas-lp .we-fit-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.emas-lp .we-fit-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.emas-lp .we-fit-no .we-fit-list li {
+  color: var(--muted);
+}
+
+.emas-lp .we-fit-mark {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  margin-top: 2px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.emas-lp .we-fit-yes .we-fit-mark {
+  background: rgba(225, 8, 126, 0.18);
+  border: 1px solid rgba(225, 8, 126, 0.48);
+  color: var(--pink-bright);
+}
+
+.emas-lp .we-fit-no .we-fit-mark {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--line);
+  color: var(--dim);
+}
+
+/* =========================================================
+   SECTION 8: VALUE STACK + OFFER BOX + GUARANTEE
+   ========================================================= */
+.emas-lp .we-stack {
+  padding: 120px 0;
+}
+
+.emas-lp .we-offer-box {
+  position: relative;
+  overflow: hidden;
+  max-width: 840px;
+  margin: 0 auto;
+  border-radius: 22px;
+  background: #0D0D0E;
+  border: 2px solid rgba(225, 8, 126, 0.65);
+  box-shadow: 0 20px 56px rgba(0, 0, 0, 0.65);
+}
+
+.emas-lp .we-offer-inner {
+  position: relative;
+  z-index: 1;
+  padding: 44px 48px 48px;
+}
+
+.emas-lp .we-stack-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: #141416;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.emas-lp .we-stack-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 26px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.emas-lp .we-stack-row:last-child {
+  border-bottom: 0;
+}
+
+.emas-lp .we-stack-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  text-align: left;
+}
+
+.emas-lp .we-stack-check {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: rgba(225, 8, 126, 0.16);
+  border: 1px solid rgba(225, 8, 126, 0.42);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+
+.emas-lp .we-stack-check svg {
+  width: 13px;
+  height: 13px;
+}
+
+.emas-lp .we-stack-item {
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.emas-lp .we-stack-item strong {
+  color: var(--white);
+  font-weight: 600;
+}
+
+.emas-lp .we-stack-value {
+  flex: 0 0 auto;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.emas-lp .we-stack-total {
+  background: #1B1B1F;
+  border-top: 1px solid var(--line);
+}
+
+.emas-lp .we-stack-total .we-stack-item {
+  font-weight: 700;
+  color: var(--white);
+  font-size: 17px;
+}
+
+.emas-lp .we-stack-total .we-stack-value {
+  color: var(--muted);
+  font-size: 17px;
+  text-decoration: line-through;
+  text-decoration-color: var(--pink-bright);
+  text-decoration-thickness: 2px;
+}
+
+.emas-lp .we-stack-today {
+  margin: 36px auto 0;
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+
+.emas-lp .we-stack-today-label {
+  display: inline-block;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pink-bright);
+  background: rgba(225, 8, 126, 0.14);
+  border: 1px solid rgba(225, 8, 126, 0.3);
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.emas-lp .we-stack-today-amt {
+  font-size: clamp(54px, 7vw, 72px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  background: linear-gradient(95deg, #FFFFFF 0%, #FFB0DC 45%, #FF3BA3 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin: 0;
+}
+
+.emas-lp .we-stack-split {
+  margin: 14px auto 0;
+  font-size: 16px;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.emas-lp .we-stack-roi {
+  margin: 10px auto 0;
+  max-width: 560px;
+  font-size: 14.5px;
+  color: var(--muted);
+}
+
+.emas-lp .we-stack-cta {
+  margin-top: 28px;
+}
+
+/* 14-Day Buy-Back Guarantee Card inside Offer Box */
+.emas-lp .we-guarantee-box {
+  margin-top: 32px;
+  padding: 22px 26px;
+  border-radius: 14px;
+  background: #141416;
+  border: 1px solid rgba(225, 8, 126, 0.34);
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  text-align: left;
+}
+
+.emas-lp .we-guarantee-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(225, 8, 126, 0.15);
+  border: 1px solid rgba(225, 8, 126, 0.38);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  color: var(--pink-bright);
+}
+
+.emas-lp .we-guarantee-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.emas-lp .we-guarantee-copy h4 {
+  font-family: "Bricolage Grotesque", "Inter", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 4px;
+}
+
+.emas-lp .we-guarantee-copy p {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* =========================================================
+   SECTION 9: QUESTIONS (Interactive Accordion FAQ)
+   ========================================================= */
+.emas-lp .we-faq {
+  padding: 120px 0;
+}
+
+.emas-lp .we-faq-list {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+}
+
+.emas-lp .we-faq-item {
+  background: #121213;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: border-color 0.25s var(--ease), background 0.25s var(--ease);
+}
+
+.emas-lp .we-faq-item:hover {
+  border-color: rgba(225, 8, 126, 0.45);
+}
+
+.emas-lp .we-faq-item[open] {
+  border-color: rgba(225, 8, 126, 0.6);
+  background: linear-gradient(145deg, #171015 0%, #121213 100%);
+}
+
+.emas-lp .we-faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 24px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  font-family: "Bricolage Grotesque", "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  color: var(--white);
+  user-select: none;
+}
+
+.emas-lp .we-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.emas-lp .we-faq-plus {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: rgba(225, 8, 126, 0.12);
+  border: 1px solid rgba(225, 8, 126, 0.28);
+  color: var(--pink-bright);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 18px;
+  line-height: 1;
+  transition: background 0.25s var(--ease), border-color 0.25s var(--ease), color 0.25s var(--ease);
+}
+
+.emas-lp .we-faq-plus::before {
+  content: "+";
+  display: inline-block;
+  transition: transform 0.25s var(--ease);
+}
+
+.emas-lp .we-faq-item[open] .we-faq-plus {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: var(--white);
+}
+
+.emas-lp .we-faq-item[open] .we-faq-plus::before {
+  transform: rotate(45deg);
+}
+
+.emas-lp .we-faq-answer {
+  padding: 0 28px 24px;
+}
+
+.emas-lp .we-faq-answer p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--muted);
+  margin: 0 0 10px;
+}
+
+.emas-lp .we-faq-answer p:last-child {
+  margin-bottom: 0;
+}
+
+/* =========================================================
+   SECTION 10: BRANDS LOGO WALL (No button after)
+   ========================================================= */
+.emas-lp .we-brands {
+  padding: 112px 0 96px;
+  text-align: center;
+}
+
+.emas-lp .we-brands-frame {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 44px 40px;
+  border-radius: 20px;
+  background: linear-gradient(180deg, rgba(16, 16, 18, 0.94) 0%, rgba(10, 10, 11, 0.96) 100%);
+  border: 1px solid var(--line);
+  box-shadow: inset 0 1px 0 rgba(225, 8, 126, 0.2);
+}
+
+.emas-lp .we-brands img {
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  filter: none;
+  opacity: 0.96;
+}
+
+/* =========================================================
+   LIGHTBOX FOR SHARP WIN SCREENSHOTS
+   ========================================================= */
+.emas-lp .we-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(5, 5, 6, 0.9);
+  backdrop-filter: blur(8px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+}
+
+.emas-lp .we-lightbox.is-open {
+  display: flex;
+}
+
+.emas-lp .we-lightbox-inner {
+  position: relative;
+  max-width: 960px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.emas-lp .we-lightbox img {
+  max-height: 86vh;
+  width: auto;
+  border-radius: 14px;
+  border: 1px solid rgba(225, 8, 126, 0.5);
+  box-shadow: 0 28px 90px rgba(0, 0, 0, 0.85);
+}
+
+.emas-lp .we-lightbox-close {
+  position: fixed;
+  top: 20px;
+  right: 24px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(225, 8, 126, 0.5);
+  background: #141414;
+  color: var(--white);
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.emas-lp .we-lightbox-close:hover {
+  background: var(--pink);
+  border-color: var(--pink);
+}
+
+/* =========================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================= */
+@media (max-width: 960px) {
+  .emas-lp .we-wins-grid,
+  .emas-lp .we-mirror-grid,
+  .emas-lp .we-trajectory {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 820px) {
+  .emas-lp .we-wrap {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .emas-lp .we-cohort-inner {
+    font-size: 11px;
+    gap: 4px 10px;
+  }
+
+  .emas-lp .we-cohort-sep {
+    display: none;
+  }
+
+  .emas-lp .we-hero {
+    padding: 40px 0 76px;
+  }
+
+  .emas-lp .we-hero-copy {
+    margin-bottom: 36px;
+  }
+
+  .emas-lp .we-eyebrow-pill {
+    margin-bottom: 22px;
+    font-size: 11px;
+    padding: 8px 14px;
+  }
+
+  .emas-lp .we-vsl-shell {
+    padding: 5px;
+    border-radius: 16px;
+    margin-bottom: 36px;
+  }
+
+  .emas-lp .we-vsl {
+    border-radius: 12px;
+  }
+
+  .emas-lp .we-cta {
+    width: 100%;
+    font-size: 16px;
+    padding: 16px 22px;
+  }
+
+  .emas-lp .we-cta-note {
+    font-size: 12px;
+  }
+
+  .emas-lp .we-mirror,
+  .emas-lp .we-story,
+  .emas-lp .we-journey,
+  .emas-lp .we-included,
+  .emas-lp .we-reviews,
+  .emas-lp .we-fit,
+  .emas-lp .we-stack,
+  .emas-lp .we-faq,
+  .emas-lp .we-brands {
+    padding: 76px 0;
+  }
+
+  .emas-lp .we-section-head {
+    margin-bottom: 44px;
+  }
+
+  .emas-lp .we-subhead {
+    font-size: 16px;
+  }
+
+  .emas-lp .we-mirror-grid,
+  .emas-lp .we-join-grid,
+  .emas-lp .we-trajectory,
+  .emas-lp .we-included-grid,
+  .emas-lp .we-bonus-grid,
+  .emas-lp .we-reviews-grid,
+  .emas-lp .we-wins-grid,
+  .emas-lp .we-fit-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .emas-lp .we-mirror-card,
+  .emas-lp .we-join-card,
+  .emas-lp .we-bonus-card,
+  .emas-lp .we-fit-card {
+    padding: 26px 22px;
+  }
+
+  .emas-lp .we-callout-bar {
+    padding: 20px 22px;
+    text-align: left;
+  }
+
+  .emas-lp .we-callout-bar p {
+    font-size: 16px;
+  }
+
+  .emas-lp .we-step:not(:last-child)::after {
+    top: 48px;
+    left: 23px;
+  }
+
+  .emas-lp .we-step {
+    grid-template-columns: 48px 1fr;
+    gap: 16px;
+  }
+
+  .emas-lp .we-step-node {
+    width: 48px;
+    height: 48px;
+    font-size: 15px;
+  }
+
+  .emas-lp .we-step-body {
+    padding: 24px 22px;
+  }
+
+  .emas-lp .we-step h3 {
+    font-size: 21px;
+  }
+
+  .emas-lp .we-step p {
+    font-size: 15.5px;
+  }
+
+  .emas-lp .we-offer-inner {
+    padding: 28px 20px 32px;
+  }
+
+  .emas-lp .we-stack-row {
+    padding: 16px 16px;
+    gap: 12px;
+  }
+
+  .emas-lp .we-stack-item {
+    font-size: 14.5px;
+  }
+
+  .emas-lp .we-stack-value {
+    font-size: 14px;
+  }
+
+  .emas-lp .we-guarantee-box {
+    padding: 18px 18px;
+    gap: 12px;
+  }
+
+  .emas-lp .we-faq-item summary {
+    padding: 20px 20px;
+    font-size: 17.5px;
+  }
+
+  .emas-lp .we-faq-answer {
+    padding: 0 20px 20px;
+  }
+
+  .emas-lp .we-brands-frame {
+    padding: 24px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emas-lp .we-bg-grid,
+  .emas-lp .we-pulse-mail,
+  .emas-lp .we-cohort-dot {
+    animation: none;
+  }
+}
+</style>
+
+<div class="emas-lp">
+  <div class="we-bg-grid" aria-hidden="true"></div>
+  <div class="we-bg-sheen" aria-hidden="true"></div>
+
+  <!-- TOP COHORT BAR -->
+  <div class="we-cohort-bar">
+    <div class="we-cohort-inner">
+      <span class="we-cohort-dot" aria-hidden="true"></span>
+      <span>Next Cohort Starts <span class="we-cohort-highlight">December 15</span></span>
+      <span class="we-cohort-sep" aria-hidden="true">&middot;</span>
+      <span>Capped at <span class="we-cohort-highlight">10 Spots</span></span>
+      <span class="we-cohort-sep" aria-hidden="true">&middot;</span>
+      <span>First 5 Get a <span class="we-cohort-highlight">Live 1-on-1 Revenue Audit With Will</span></span>
+    </div>
+  </div>
+
+  <!-- 1. HERO -->
+  <section class="we-hero">
+    <div class="we-wrap">
+      <div class="we-hero-copy">
+        <div class="we-eyebrow-pill">
+          <span class="we-pulse-mail" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+              <path d="M22 6.5l-10 6.5L2 6.5"></path>
+            </svg>
+          </span>
+          <span>Email Marketing Agency School &middot; 6-Week Growth Sprint</span>
+        </div>
+        <h1>
+          Add an Extra <span class="we-accent-grad">$3K&#8211;$10K/Month</span> to Your Email or Retention Agency
+          <span class="we-accent-grad">in 6 Weeks</span>
+        </h1>
+        <p class="we-hero-lead">
+          Stop relying on referrals and undercharging for email work. <strong>Fix your offer, raise your retainers, and install a predictable system</strong> to land clients consistently.
+        </p>
+      </div>
+
+      <div class="we-vsl-shell">
+        <div class="we-vsl">
+          <video
+            controls
+            playsinline
+            preload="none"
+            poster="https://assets.cdn.filesafe.space/AIbFv7lPCKMCFzmtAABw/media/6a833b918143df7d49281f07.png"
+            src="https://assets.cdn.filesafe.space/AIbFv7lPCKMCFzmtAABw/media/6a8321d138315703fbb63ed4.mp4"
+            title="Email Marketing Agency School"
+          ></video>
+        </div>
+      </div>
+
+      <div class="we-cta-block">
+        <a class="we-cta" href="#checkout">
+          <span>Claim Your Spot</span>
+          <span class="we-cta-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <p class="we-cta-note">Starts December 15 &middot; 10 spots max &middot; $999 one-time, then $199/month (cancel anytime)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. THE MIRROR (THE REAL BOTTLENECK) -->
+  <section class="we-mirror we-band-solid">
+    <div class="we-wrap">
+      <div class="we-section-head">
+        <span class="we-mono-tag">The Real Bottleneck</span>
+        <h2>You know how to grow your clients&#8217; revenue with email. You just don&#8217;t have a system to grow your own.</h2>
+        <p class="we-subhead">
+          Most established email and retention freelancers don&#8217;t have a delivery problem. They have a <strong>sales, pricing, and pipeline problem</strong>.
+        </p>
+      </div>
+
+      <div class="we-mirror-grid">
+        <article class="we-mirror-card">
+          <span class="we-mirror-num">01 &middot; Inconsistent Pipeline</span>
+          <h3>The Revenue Rollercoaster</h3>
+          <p>Bouncing from $10K to $3K and back again because referrals dry up the second you get buried in client campaigns and flows.</p>
+        </article>
+
+        <article class="we-mirror-card">
+          <span class="we-mirror-num">02 &middot; Pricing Ceiling</span>
+          <h3>Undercharging for Real Results</h3>
+          <p>Delivering full-stack Klaviyo strategy, copy, and design for $1K&#8211;$2K retainers while agencies with half your skill close $3K&#8211;$5K+ every month.</p>
+        </article>
+
+        <article class="we-mirror-card">
+          <span class="we-mirror-num">03 &middot; Solo Bottleneck</span>
+          <h3>Wearing Every Hat Alone</h3>
+          <p>Trying to write emails, manage accounts, and chase down new clients in the leftover hours of your week without a repeatable playbook.</p>
+        </article>
+      </div>
+
+      <div class="we-callout-bar">
+        <p>The goal of the 6-week sprint is simple: add your next <span class="we-pink-num">$3K&#8211;$10K/month</span> in recurring agency revenue &#8212; starting with the fastest wins first.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. HERE'S WHAT YOU'RE JOINING -->
+  <section class="we-story we-band-dark">
+    <div class="we-wrap">
+      <div class="we-section-head">
+        <span class="we-mono-tag">Inside EMAS</span>
+        <h2>Here&#8217;s what you&#8217;re joining</h2>
+        <p class="we-subhead">
+          <strong>Email Marketing Agency School</strong> is a private cohort-based sprint and community for email and retention agency owners. You join, you get access, and we go to work.
+        </p>
+      </div>
+
+      <div class="we-join-grid">
+        <article class="we-join-card we-join-card-accent">
+          <div class="we-join-card-top">
+            <div class="we-join-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#FF3BA3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V21"></path>
+                <circle cx="8" cy="7" r="3"></circle>
+                <path d="M22 21v-1.5a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a3 3 0 0 1 0 5.74"></path>
+              </svg>
+            </div>
+            <span class="we-card-label">01 &middot; Community</span>
+          </div>
+          <h3>The community on Skool</h3>
+          <p>A private room of active email and retention agency owners sharing real audits, outreach wins, and pricing breakdowns.</p>
+        </article>
+
+        <article class="we-join-card">
+          <div class="we-join-card-top">
+            <div class="we-join-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#FF3BA3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="6" width="13" height="12" rx="2"></rect>
+                <path d="M15 10l7-4v12l-7-4z"></path>
+              </svg>
+            </div>
+            <span class="we-card-label">02 &middot; Weekly Calls</span>
+          </div>
+          <h3>Live group coaching calls</h3>
+          <p>Show up each week, bring your audits, proposals, or pipeline, and get direct feedback on the deals right in front of you.</p>
+        </article>
+
+        <article class="we-join-card">
+          <div class="we-join-card-top">
+            <div class="we-join-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#FF3BA3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 6H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-2"></path>
+                <rect x="8" y="2" width="12" height="16" rx="2"></rect>
+                <path d="M12 7h4M12 11h4M12 15h3"></path>
+              </svg>
+            </div>
+            <span class="we-card-label">03 &middot; Playbook</span>
+          </div>
+          <h3>The course, SOPs, and templates</h3>
+          <p>Every training, audit deck, sales script, and delivery checklist I used to scale FlowCandy to seven figures and beyond.</p>
+        </article>
+
+        <article class="we-join-card we-join-card-accent">
+          <div class="we-join-card-top">
+            <div class="we-join-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#FF3BA3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12a8 8 0 0 1-8 8H7l-4 3V12a8 8 0 1 1 18 0z"></path>
+              </svg>
+            </div>
+            <span class="we-card-label">04 &middot; Direct Access</span>
+          </div>
+          <h3>Direct DMs with me</h3>
+          <p>Message me directly when you&#8217;re pricing a retainer, sending a follow-up, or prepping a sales call so you never stall out.</p>
+        </article>
+      </div>
+
+      <!-- First -> Next -> Then Progression -->
+      <div class="we-trajectory">
+        <article class="we-traj-step">
+          <span class="we-traj-kicker">First &middot; Weeks 1&#8211;6</span>
+          <h3>Add Your Next $3K&#8211;$10K/Month</h3>
+          <p>Unlock fast revenue from warm contacts, past leads, and current clients while closing bigger retainers.</p>
+        </article>
+        <article class="we-traj-step">
+          <span class="we-traj-kicker">Next &middot; Momentum</span>
+          <h3>Predictable Leads &amp; Team Delivery</h3>
+          <p>Premium leads coming in every week, higher-ticket clients closing every month, and delivery handled by your team.</p>
+        </article>
+        <article class="we-traj-step">
+          <span class="we-traj-kicker">Then &middot; Scale</span>
+          <h3>$100K/Month Agency Without You</h3>
+          <p>A high-margin email and retention agency with real SOPs, A-players, and freedom over your calendar.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. HERE'S THE 6-WEEK PLAN (Timeline) -->
+  <section class="we-journey we-band-solid">
+    <div class="we-wrap">
+      <div class="we-section-head">
+        <span class="we-mono-tag">The 6-Week Roadmap</span>
+        <h2>Here&#8217;s the 6-week Growth Sprint</h2>
+        <p class="we-subhead">Built in the exact order that puts new recurring revenue on the board fastest &#8212; then turns it into a repeatable machine.</p>
+      </div>
+
+      <div class="we-timeline">
+        <article class="we-step">
+          <div class="we-step-node" aria-hidden="true">01</div>
+          <div class="we-step-body">
+            <span class="we-step-label">Weeks 1&#8211;2</span>
+            <h3>Fast revenue &amp; offer upgrade</h3>
+            <p>Start with the lowest-hanging money first: re-win past leads, upsell current clients, activate referrals, and rebuild your audit and pricing so your next retainer closes at $2.5K&#8211;$5K+/month.</p>
+          </div>
+        </article>
+
+        <article class="we-step">
+          <div class="we-step-node" aria-hidden="true">02</div>
+          <div class="we-step-body">
+            <span class="we-step-label">Weeks 3&#8211;4</span>
+            <h3>Predictable client acquisition</h3>
+            <p>Install a repeatable marketing and sales system &#8212; cleaning up your pipeline, running high-converting outreach and content, and consistently booking calls with brands ready to pay for retention.</p>
+          </div>
+        </article>
+
+        <article class="we-step">
+          <div class="we-step-node" aria-hidden="true">03</div>
+          <div class="we-step-body">
+            <span class="we-step-label">Weeks 5&#8211;6</span>
+            <h3>Delivery systems &amp; scaling</h3>
+            <p>Protect your margins as new retainers land. Eliminate scope creep, standardize fulfillment with proven SOPs, and start hiring A-players so you can scale past $15K&#8211;$30K/month without burning out.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="we-journey-cta">
+        <div class="we-cta-block">
+          <a class="we-cta" href="#checkout">
+            <span>Claim Your Spot</span>
+            <span class="we-cta-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <p class="we-cta-note">Starts December 15 &middot; 10 spots max &middot; $999 one-time, then $199/month (cancel anytime)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. WHAT'S INCLUDED + BONUSES -->
+  <section class="we-included we-band-dark">
+    <div class="we-wrap">
+      <div class="we-section-head">
+        <span class="we-mono-tag">Inside The Portal</span>
+        <h2>What&#8217;s Included In Email Marketing Agency School</h2>
+      </div>
+
+      <div class="we-included-grid">
+        <figure class="we-included-card">
+          <div class="we-included-media">
+            <img src="https://assets.cdn.filesafe.space/AIbFv7lPCKMCFzmtAABw/media/6a83238f255b571c8e515346.png" alt="SOPs, checklists, and agency resources including a monthly review dashboard" width="1200" height="800" loading="lazy">
+          </div>
+          <figcaption class="we-included-meta">
+            <span class="we-included-idx">01 &middot; SOPs &amp; Checklists</span>
+            <p>Get access to the SOPs, checklists, and resources I used to scale my agency to seven figures and beyond.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="we-included-card">
+          <div class="we-included-media">
+            <img src="https://assets.cdn.filesafe.space/AIbFv7lPCKMCFzmtAABw/media/6a83238ff730bf01a0b0fb33.png" alt="The Path to $1,000,000 community training graphic" width="1200" height="800" loading="lazy">
+          </div>
+          <figcaption class="we-included-meta">
+            <span class="we-included-idx">02 &middot; Skool Community</span>
+            <p>Join a community of email service providers focused on growing their agencies.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="we-included-card">
+          <div class="we-included-media">
+            <img src="https://assets.cdn.filesafe.space/AIbFv7lPCKMCFzmtAABw/media/6a83238f1082d648779f8607.png" alt="Training video still: Scaling Your Agency, The A Player Hiring System" width="1200" height="800" loading="lazy">
+          </div>
+          <figcaption class="we-included-meta">
+            <span class="we-included-idx">03 &middot; Video Trainings</span>
+            <p>Video trainings and resources to help you get more leads, clients, and better systems.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="we-included-card">
+          <div class="we-included-media">
+            <img src="https://assets.cdn.filesafe.space/AIbFv7lPCKMCFzmtAABw/media/6a83238f1348f05552e75256.png" alt="A live group call with members on a video conference" width="1200" height="800" loading="lazy">
+          </div>
+          <figcaption class="we-included-meta">
+            <span class="we-included-idx">04 &middot; Live Group Calls</span>
+            <p>Live group calls with me where you can ask anything and get direct help on the work in front of you.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- Sprint Bonuses -->
+      <div class="we-bonus-grid">
+        <article class="we-bonus-card">
+          <span class="we-bonus-badge">Included Bonus</span>
+          <h3>The High-Ticket Client Playbook</h3>
+          <p>Copy-and-paste upsell, re-win, referral, and 9-word follow-up scripts &#8212; plus the Revenue Audit template you can customize and send in Week 1.</p>
+        </article>
+
+        <article class="we-bonus-card">
+          <span class="we-bonus-badge">Fast-Action Bonus &middot; First 5 Spots</span>
+          <h3>Live 15-Min 1-on-1 Revenue Audit With Will</h3>
+          <p>The first 5 agency owners to claim a spot in the Dec 15 cohort get a live 1-on-1 audit with me to map out your fastest path to an extra $3K&#8211;$10K/month.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. WHAT MEMBERS SAY -->
+  <section class="we-reviews we-band-solid">
+    <div class="we-wrap">
+      <div class="we-section-head">
+        <span class="we-mono-tag">Proof &amp; Results</span>
+        <h2>What Members Say</h2>
+      </div>
+
+      <div class="we-reviews-grid">
+        <figure class="we-review-card">
+          <div class="we-review-stage">
+            <video
+              controls
+              playsinline
+              preload="none"
+              poster="https://files.leadconnectorhq.com/file/6af7a0f246ffbbfbd81ce36c/review-tam-le-16x9-poster.jpg"
+              src="https://files.leadconnectorhq.com/file/6af7a0f4fdf6b54fd70e85ca/review-tam-le-16x9.mp4"
+              title="Member review"
+            ></video>
+          </div>
+        </figure>
+
+        <figure class="we-review-card">
+          <div class="we-review-stage">
+            <video
+              controls
+              playsinline
+              preload="none"
+              poster="https://files.leadconnectorhq.com/file/6af7a0f3ee7b01bee2c26b8b/review-matias-quintero-16x9-poster.jpg"
+              src="https://files.leadconnectorhq.com/file/6af7a0f5fdf6b54fd70e8600/review-matias-quintero-16x9.mp4"
+              title="Member review"
+            ></video>
+          </div>
+        </figure>
+      </div>
+
+      <div class="we-wins-divider">
+        <span>Member Wins Inside Skool</span>
+      </div>
+
+      <div class="we-wins-grid">
+        <figure class="we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: two new clients from a referral program">
+          <img src="https://files.leadconnectorhq.com/file/6afb16047c3b573a62802869/emas-win-01.png" alt="Community win: two new clients from a referral program" width="1027" height="858" loading="lazy">
+        </figure>
+        <figure class="we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: a new client signed at $700/month">
+          <img src="https://files.leadconnectorhq.com/file/6afb16056b9476a3ac8d0a20/emas-win-02.png" alt="Community win: a new client signed at $700/month" width="1029" height="832" loading="lazy">
+        </figure>
+        <figure class="we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: booked a call with a Dream 100 client">
+          <img src="https://files.leadconnectorhq.com/file/6afb1606fdf6b54fd76d90a3/emas-win-03.png" alt="Community win: booked a call with a Dream 100 client" width="1027" height="838" loading="lazy">
+        </figure>
+        <figure class="we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: an $8,500 client later acquired by Unilever">
+          <img src="https://files.leadconnectorhq.com/file/6afb1606893246071fc1ecec/emas-win-04.png" alt="Community win: an $8,500 client later acquired by Unilever" width="1029" height="590" loading="lazy">
+        </figure>
+        <figure class="we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: a client upsold to $2k/month">
+          <img src="https://files.leadconnectorhq.com/file/6afb16076223b8139d5eaba3/emas-win-05.png" alt="Community win: a client upsold to $2k/month" width="1029" height="790" loading="lazy">
+        </figure>
+        <figure class="we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: a client monthly package doubled">
+          <img src="https://files.leadconnectorhq.com/file/6afb160738d69cb41d33d3a7/emas-win-06.png" alt="Community win: a client monthly package doubled" width="1029" height="555" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. WHO THIS IS FOR / NOT FOR -->
+  <section class="we-fit we-band-dark">
+    <div class="we-wrap">
+      <div class="we-section-head">
+        <span class="we-mono-tag">Right Fit</span>
+        <h2>Who This Sprint Is Built For</h2>
+        <p class="we-subhead">We keep each cohort small (10 spots max) so the room stays sharp and focused on real agency growth.</p>
+      </div>
+
+      <div class="we-fit-grid">
+        <article class="we-fit-card we-fit-yes">
+          <h3>This Is For You If&#8230;</h3>
+          <ul class="we-fit-list">
+            <li>
+              <span class="we-fit-mark" aria-hidden="true">&#10003;</span>
+              <span>You&#8217;re an email or retention marketing freelancer or agency owner already working with paying clients.</span>
+            </li>
+            <li>
+              <span class="we-fit-mark" aria-hidden="true">&#10003;</span>
+              <span>You know how to drive results in Klaviyo or lifecycle marketing, but your lead flow and sales feel inconsistent.</span>
+            </li>
+            <li>
+              <span class="we-fit-mark" aria-hidden="true">&#10003;</span>
+              <span>You want to raise your retainers to $2.5K&#8211;$5K+/month and build a predictable agency business.</span>
+            </li>
+            <li>
+              <span class="we-fit-mark" aria-hidden="true">&#10003;</span>
+              <span>You&#8217;re ready to show up, use the scripts and audit playbook, and execute for 6 weeks.</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="we-fit-card we-fit-no">
+          <h3>Skip This If&#8230;</h3>
+          <ul class="we-fit-list">
+            <li>
+              <span class="we-fit-mark" aria-hidden="true">&times;</span>
+              <span>You&#8217;re starting at $0 and still learning the basics of Klaviyo or how to build emails from scratch.</span>
+            </li>
+            <li>
+              <span class="we-fit-mark" aria-hidden="true">&times;</span>
+              <span>You&#8217;re looking for a push-button shortcut without sending outreach, running audits, or talking to prospects.</span>
+            </li>
+            <li>
+              <span class="we-fit-mark" aria-hidden="true">&times;</span>
+              <span>You want another passive video course to watch instead of doing the work alongside active agency owners.</span>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. HERE'S EVERYTHING YOU GET (Value Stack + Offer Box + Buy-Back Guarantee) -->
+  <section class="we-stack we-band-solid" id="offer">
+    <div class="we-wrap">
+      <div class="we-section-head">
+        <span class="we-mono-tag">December 15 Cohort</span>
+        <h2>Here&#8217;s everything you get</h2>
+        <p class="we-subhead">One focused 6-week Growth Sprint capped at 10 agency owners. Here&#8217;s everything included.</p>
+      </div>
+
+      <div class="we-offer-box">
+        <div class="we-offer-inner">
+          <ul class="we-stack-list">
+            <li class="we-stack-row">
+              <div class="we-stack-left">
+                <span class="we-stack-check" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="#FF3BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.4l3 3 6.6-6.8"/></svg>
+                </span>
+                <span class="we-stack-item"><strong>The 6-Week EMAS Growth Sprint:</strong> full course, SOPs, templates, and video trainings</span>
+              </div>
+              <span class="we-stack-value">$1,997</span>
+            </li>
+            <li class="we-stack-row">
+              <div class="we-stack-left">
+                <span class="we-stack-check" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="#FF3BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.4l3 3 6.6-6.8"/></svg>
+                </span>
+                <span class="we-stack-item"><strong>Direct DMs with Will</strong> throughout the sprint for pricing, deal &amp; pipeline feedback</span>
+              </div>
+              <span class="we-stack-value">$1,497</span>
+            </li>
+            <li class="we-stack-row">
+              <div class="we-stack-left">
+                <span class="we-stack-check" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="#FF3BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.4l3 3 6.6-6.8"/></svg>
+                </span>
+                <span class="we-stack-item"><strong>Weekly live group coaching calls</strong> (all recorded)</span>
+              </div>
+              <span class="we-stack-value">$997</span>
+            </li>
+            <li class="we-stack-row">
+              <div class="we-stack-left">
+                <span class="we-stack-check" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="#FF3BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.4l3 3 6.6-6.8"/></svg>
+                </span>
+                <span class="we-stack-item"><strong>Bonus &#8212; The High-Ticket Client Playbook:</strong> upsell, re-win, referral &amp; 9-word follow-up scripts + Revenue Audit template</span>
+              </div>
+              <span class="we-stack-value">$797</span>
+            </li>
+            <li class="we-stack-row">
+              <div class="we-stack-left">
+                <span class="we-stack-check" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="#FF3BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.4l3 3 6.6-6.8"/></svg>
+                </span>
+                <span class="we-stack-item"><strong>Access to the private EMAS Skool community</strong></span>
+              </div>
+              <span class="we-stack-value">$497</span>
+            </li>
+            <li class="we-stack-row">
+              <div class="we-stack-left">
+                <span class="we-stack-check" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="#FF3BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.4l3 3 6.6-6.8"/></svg>
+                </span>
+                <span class="we-stack-item"><strong>Fast-Action Bonus (First 5):</strong> Live 15-minute 1-on-1 Revenue Audit with Will</span>
+              </div>
+              <span class="we-stack-value">$500</span>
+            </li>
+            <li class="we-stack-row we-stack-total">
+              <div class="we-stack-left">
+                <span class="we-stack-item">Total value</span>
+              </div>
+              <span class="we-stack-value">$6,285</span>
+            </li>
+          </ul>
+
+          <div class="we-stack-today">
+            <span class="we-stack-today-label">Dec 15 Cohort &middot; 10 Spots Max</span>
+            <p class="we-stack-today-amt">$999</p>
+            <p class="we-stack-split">Or 2 payments of $549 &middot; Then $199/month for the community &amp; weekly call (cancel anytime)</p>
+            <p class="we-stack-roi">One single $2,500&#8211;$3,000/month retainer pays for the entire sprint 3&times; over in Month 1.</p>
+          </div>
+
+          <div class="we-stack-cta">
+            <div class="we-cta-block">
+              <a class="we-cta" href="#checkout">
+                <span>Claim Your Spot</span>
+                <span class="we-cta-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <p class="we-cta-note">Starts December 15 &middot; 10 spots max &middot; $999 one-time, then $199/month (cancel anytime)</p>
+            </div>
+          </div>
+
+          <div class="we-guarantee-box">
+            <div class="we-guarantee-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </div>
+            <div class="we-guarantee-copy">
+              <h4>14-Day Buy-Back Guarantee</h4>
+              <p>Take two full weeks inside the sprint, the scripts, the community, and the live calls. If you&#8217;re not over the moon in love with it, I&#8217;ll buy it back from you. Full refund, no questions asked.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. QUESTIONS (Interactive Accordion) -->
+  <section class="we-faq we-band-dark">
+    <div class="we-wrap">
+      <div class="we-section-head">
+        <span class="we-mono-tag">FAQ</span>
+        <h2>Questions</h2>
+      </div>
+
+      <div class="we-faq-list">
+        <details class="we-faq-item" open>
+          <summary>
+            <span>What&#8217;s the investment and commitment?</span>
+            <span class="we-faq-plus" aria-hidden="true"></span>
+          </summary>
+          <div class="we-faq-answer">
+            <p>$999 one-time (or 2 payments of $549) for the 6-week Growth Sprint. After Week 6, you can stay in the community and weekly calls for $199/month to keep the momentum going &#8212; cancel anytime.</p>
+          </div>
+        </details>
+
+        <details class="we-faq-item">
+          <summary>
+            <span>How does the 14-day buy-back guarantee work?</span>
+            <span class="we-faq-plus" aria-hidden="true"></span>
+          </summary>
+          <div class="we-faq-answer">
+            <p>Two full weeks. If you&#8217;re not over the moon in love with it within your first 14 days, message us and I&#8217;ll buy it back from you &#8212; full refund, no questions asked.</p>
+          </div>
+        </details>
+
+        <details class="we-faq-item">
+          <summary>
+            <span>When does the next cohort start, and how do the 10 spots work?</span>
+            <span class="we-faq-plus" aria-hidden="true"></span>
+          </summary>
+          <div class="we-faq-answer">
+            <p>A new sprint group starts on the 15th of every month and is capped at 10 agency owners so everyone gets direct feedback in DMs and on weekly calls.</p>
+            <p>The first 5 people to claim a spot in each cohort also get a live 15-minute 1-on-1 Revenue Audit with Will.</p>
+          </div>
+        </details>
+
+        <details class="we-faq-item">
+          <summary>
+            <span>What if I only have 1 or 2 clients right now?</span>
+            <span class="we-faq-plus" aria-hidden="true"></span>
+          </summary>
+          <div class="we-faq-answer">
+            <p>You&#8217;re in the exact right place. In Weeks 1&#8211;2 we unlock the fastest wins from any current clients, past leads, and warm contacts first &#8212; and in Weeks 3&#8211;4 we install your repeatable acquisition system so you&#8217;re signing new $2.5K&#8211;$5K/month retainers consistently.</p>
+          </div>
+        </details>
+
+        <details class="we-faq-item">
+          <summary>
+            <span>When are the live calls?</span>
+            <span class="we-faq-plus" aria-hidden="true"></span>
+          </summary>
+          <div class="we-faq-answer">
+            <p>One live group call each week, recorded, so you can show up live or watch the replay.</p>
+            <p>Wednesdays at 12pm US Eastern / 5pm London / 9pm Dubai / 2am Thursday Tokyo.</p>
+          </div>
+        </details>
+
+        <details class="we-faq-item">
+          <summary>
+            <span>How do I manage billing or cancel?</span>
+            <span class="we-faq-plus" aria-hidden="true"></span>
+          </summary>
+          <div class="we-faq-answer">
+            <p>You&#8217;ll get a self-serve billing portal link in your welcome email. Use it anytime to update your card, see invoices, or cancel your $199/month membership after the sprint.</p>
+          </div>
+        </details>
+
+        <details class="we-faq-item">
+          <summary>
+            <span>Is this a Skool community?</span>
+            <span class="we-faq-plus" aria-hidden="true"></span>
+          </summary>
+          <div class="we-faq-answer">
+            <p>Yes. When you join, you get immediate access to the Email Marketing Agency School community on Skool, plus the full 6-week Growth Sprint course, The High-Ticket Client Playbook, weekly calls, and direct DMs with me.</p>
+          </div>
+        </details>
+
+        <details class="we-faq-item">
+          <summary>
+            <span>Who is it for?</span>
+            <span class="we-faq-plus" aria-hidden="true"></span>
+          </summary>
+          <div class="we-faq-answer">
+            <p>Email marketing and retention marketing freelancers or agency owners who are already in business and working with clients.</p>
+            <p>This sprint is designed to help established service providers grow and scale &#8212; not for those starting from scratch.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. BRANDS WALL (No button after) -->
+  <section class="we-brands we-band-solid">
+    <div class="we-wrap">
+      <div class="we-section-head">
+        <span class="we-mono-tag">Track Record</span>
+        <h2>Will Has Worked With Hundreds of Brands In Email Marketing</h2>
+      </div>
+      <div class="we-brands-frame">
+        <img
+          src="https://files.leadconnectorhq.com/file/6b0201378b5100b36a5b5345/emas-logo-wall-white.png"
+          alt="Logos of brands Will has worked with, including Colgate, Duke Cannon, AWE, C4 Energy, Marucci, Natural Stacks, Sabre, KaChava, AeroPress, Outdoorplay, beer, Wonder Valley, biolare, Coterie, momofuku, NowACTIV, terraflame, Coast Appliances, Design Essentials, and Kiki Milk"
+          width="1819"
+          height="398"
+          loading="lazy"
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal for Sharp Win Screenshots -->
+  <div class="we-lightbox" role="dialog" aria-modal="true" aria-label="Member win screenshot preview">
+    <button type="button" class="we-lightbox-close" aria-label="Close preview">&times;</button>
+    <div class="we-lightbox-inner">
+      <img src="" alt="">
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var EMAS_CTA_HREF = "#checkout";
+  var root = document.querySelector(".emas-lp");
+  if (!root) return;
+
+  // 1. Single source of truth for checkout URL
+  var links = root.querySelectorAll("a.we-cta");
+  for (var i = 0; i < links.length; i++) {
+    links[i].setAttribute("href", EMAS_CTA_HREF);
+  }
+
+  // 2. Ensure only one video plays at a time
+  var videos = root.querySelectorAll("video");
+  for (var v = 0; v < videos.length; v++) {
+    videos[v].addEventListener("play", function () {
+      var self = this;
+      for (var j = 0; j < videos.length; j++) {
+        if (videos[j] !== self) {
+          try { videos[j].pause(); } catch (err) {}
+        }
+      }
+    });
+  }
+
+  // 3. Click-to-zoom lightbox for sharp student win screenshots
+  var lightbox = root.querySelector(".we-lightbox");
+  var lightboxImg = lightbox ? lightbox.querySelector("img") : null;
+  var lightboxClose = lightbox ? lightbox.querySelector(".we-lightbox-close") : null;
+  var winCards = root.querySelectorAll(".we-win-card");
+
+  function openLightbox(img) {
+    if (!lightbox || !lightboxImg || !img) return;
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt || "";
+    lightbox.classList.add("is-open");
+  }
+
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.classList.remove("is-open");
+  }
+
+  for (var w = 0; w < winCards.length; w++) {
+    (function (card) {
+      var img = card.querySelector("img");
+      card.addEventListener("click", function () { openLightbox(img); });
+      card.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openLightbox(img);
+        }
+      });
+    })(winCards[w]);
+  }
+
+  if (lightbox) {
+    lightbox.addEventListener("click", function (e) {
+      if (e.target === lightbox || e.target === lightboxClose) closeLightbox();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closeLightbox();
+    });
+  }
+})();
+</script>
