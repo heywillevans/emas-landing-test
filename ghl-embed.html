@@ -375,7 +375,7 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
   line-height: 1.08;
   color: var(--white);
   margin: 0 auto 24px;
-  max-width: 24ch;
+  max-width: 28ch;
   text-wrap: balance;
 }
 
@@ -498,7 +498,7 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
 }
 
 /* =========================================================
-   SECTION 2: THE MIRROR (THE REAL BOTTLENECK)
+   SECTION 3: THE MIRROR (THE REAL BOTTLENECK)
    ========================================================= */
 .emas-lp .we-mirror {
   padding: 112px 0;
@@ -514,7 +514,7 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
 }
 
 .emas-lp .we-mirror-card {
-  background: #0D0D0E;
+  background: #121213;
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   padding: 32px 28px;
@@ -577,145 +577,6 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
   font-family: "JetBrains Mono", ui-monospace, monospace;
   color: var(--pink-bright);
   font-weight: 600;
-}
-
-/* =========================================================
-   SECTION 3: HERE'S WHAT YOU'RE JOINING + TRAJECTORY
-   ========================================================= */
-.emas-lp .we-story {
-  padding: 112px 0;
-}
-
-.emas-lp .we-join-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-  max-width: 1120px;
-  margin: 0 auto;
-  align-items: stretch;
-}
-
-.emas-lp .we-join-card {
-  position: relative;
-  background: #121213;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-  padding: 36px;
-  text-align: left;
-  min-width: 0;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.3s var(--ease), border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
-}
-
-.emas-lp .we-join-card.we-join-card-accent {
-  background: linear-gradient(145deg, #160E13 0%, #111112 68%, rgba(225, 8, 126, 0.09) 100%);
-  border-color: rgba(225, 8, 126, 0.32);
-}
-
-.emas-lp .we-join-card:hover {
-  transform: translateY(-4px);
-  border-color: var(--pink);
-  box-shadow: 0 18px 48px rgba(225, 8, 126, 0.14);
-}
-
-.emas-lp .we-join-card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 24px;
-}
-
-.emas-lp .we-join-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
-  background: var(--pink-soft);
-  border: 1px solid rgba(225, 8, 126, 0.3);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex: 0 0 auto;
-}
-
-.emas-lp .we-join-icon svg {
-  width: 22px;
-  height: 22px;
-  display: block;
-}
-
-.emas-lp .we-card-label {
-  font-family: "JetBrains Mono", ui-monospace, monospace;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--pink-bright);
-  padding: 5px 10px;
-  border-radius: 6px;
-  background: rgba(225, 8, 126, 0.1);
-  border: 1px solid rgba(225, 8, 126, 0.22);
-}
-
-.emas-lp .we-join-card h3 {
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: -0.025em;
-  line-height: 1.25;
-  margin: 0 0 10px;
-  color: var(--white);
-}
-
-.emas-lp .we-join-card p {
-  font-size: 16px;
-  line-height: 1.65;
-  color: var(--muted);
-}
-
-/* First -> Next -> Then Trajectory Strip */
-.emas-lp .we-trajectory {
-  max-width: 1120px;
-  margin: 32px auto 0;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-}
-
-.emas-lp .we-traj-step {
-  background: #121213;
-  border: 1px solid var(--line);
-  border-top: 3px solid var(--pink);
-  border-radius: var(--radius);
-  padding: 24px 24px 26px;
-  text-align: left;
-}
-
-.emas-lp .we-traj-kicker {
-  display: inline-block;
-  font-family: "JetBrains Mono", ui-monospace, monospace;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--pink-bright);
-  margin-bottom: 10px;
-}
-
-.emas-lp .we-traj-step h3 {
-  font-size: 19px;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  line-height: 1.3;
-  color: var(--white);
-  margin-bottom: 8px;
-}
-
-.emas-lp .we-traj-step p {
-  font-size: 14.5px;
-  line-height: 1.6;
-  color: var(--muted);
 }
 
 /* =========================================================
@@ -903,12 +764,12 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
   line-height: 1.6;
 }
 
-/* Included + Fast-Action Bonus Cards */
+/* Included Bonus Card */
 .emas-lp .we-bonus-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-  margin-top: 32px;
+  grid-template-columns: 1fr;
+  max-width: 760px;
+  margin: 32px auto 0;
   text-align: left;
 }
 
@@ -951,33 +812,46 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
 }
 
 /* =========================================================
-   SECTION 6: WHAT MEMBERS SAY (Videos + Sharp Win Proof)
+   SECTION 2: WHAT MEMBERS SAY (Unified Social-Proof Masonry Feed)
    ========================================================= */
 .emas-lp .we-reviews {
-  padding: 120px 0;
+  padding: 104px 0 112px;
   text-align: center;
 }
 
-.emas-lp .we-reviews-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px;
-  max-width: 1160px;
+.emas-lp .we-proof-feed {
+  column-count: 3;
+  column-gap: 22px;
+  max-width: 1180px;
   margin: 0 auto;
-  align-items: stretch;
+  text-align: left;
 }
 
-.emas-lp .we-review-card {
+.emas-lp .we-proof-card {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  margin: 0 0 22px;
+  vertical-align: top;
+  break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+  page-break-inside: avoid;
   background: #0D0D0E;
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   padding: 12px;
-  transition: border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
+  text-align: left;
+  transition: border-color 0.28s var(--ease), box-shadow 0.28s var(--ease);
+}
+
+.emas-lp .we-review-card {
+  background: linear-gradient(160deg, #160D12 0%, #0D0D0E 68%);
+  border-color: rgba(225, 8, 126, 0.36);
 }
 
 .emas-lp .we-review-card:hover {
-  border-color: rgba(225, 8, 126, 0.55);
-  box-shadow: 0 18px 44px rgba(225, 8, 126, 0.14);
+  border-color: rgba(225, 8, 126, 0.65);
+  box-shadow: 0 18px 44px rgba(225, 8, 126, 0.16);
 }
 
 .emas-lp .we-review-stage {
@@ -985,70 +859,93 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
   overflow: hidden;
   background: #000;
   border-radius: 10px;
-}
-
-.emas-lp .we-wins-divider {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-  margin: 64px auto 32px;
-  max-width: 1160px;
-}
-
-.emas-lp .we-wins-divider::before,
-.emas-lp .we-wins-divider::after {
-  content: "";
-  flex: 1 1 auto;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(225, 8, 126, 0.3), transparent);
-}
-
-.emas-lp .we-wins-divider span {
-  font-family: "JetBrains Mono", ui-monospace, monospace;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--pink-bright);
-  white-space: nowrap;
-}
-
-.emas-lp .we-wins-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-  max-width: 1160px;
-  margin: 0 auto;
-  align-items: start;
+  border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .emas-lp .we-win-card {
-  position: relative;
-  width: 100%;
-  min-width: 0;
-  padding: 10px;
-  background: #0D0D0E;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
   cursor: zoom-in;
-  transition: transform 0.28s var(--ease), border-color 0.28s var(--ease), box-shadow 0.28s var(--ease);
 }
 
-.emas-lp .we-win-card:hover {
-  transform: translateY(-4px);
+.emas-lp .we-win-card:hover,
+.emas-lp .we-win-card:focus-visible {
   border-color: var(--pink);
   box-shadow: 0 18px 42px rgba(225, 8, 126, 0.16);
+  outline: none;
+}
+
+.emas-lp .we-win-media {
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #FFFFFF;
 }
 
 .emas-lp .we-win-card img {
   width: 100%;
   height: auto;
-  border-radius: 10px;
+  border-radius: 0;
   filter: none;
   opacity: 1;
   transform: none;
   image-rendering: auto;
+}
+
+.emas-lp .we-proof-caption {
+  padding: 14px 6px 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.emas-lp .we-proof-caption-video {
+  padding: 12px 6px 2px;
+}
+
+.emas-lp .we-proof-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.emas-lp .we-proof-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--pink-bright);
+}
+
+.emas-lp .we-proof-tag::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--pink);
+  flex: 0 0 auto;
+}
+
+.emas-lp .we-proof-zoom {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--dim);
+  transition: color 0.25s var(--ease);
+}
+
+.emas-lp .we-win-card:hover .we-proof-zoom {
+  color: var(--pink-bright);
+}
+
+.emas-lp .we-proof-caption p {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--text);
 }
 
 /* =========================================================
@@ -1068,7 +965,7 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
 }
 
 .emas-lp .we-fit-card {
-  background: #121213;
+  background: #0D0D0E;
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   padding: 36px;
@@ -1139,7 +1036,7 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
 }
 
 /* =========================================================
-   SECTION 8: VALUE STACK + OFFER BOX + GUARANTEE
+   SECTION 7: OFFER BOX + GUARANTEE
    ========================================================= */
 .emas-lp .we-stack {
   padding: 120px 0;
@@ -1159,100 +1056,11 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
 .emas-lp .we-offer-inner {
   position: relative;
   z-index: 1;
-  padding: 44px 48px 48px;
-}
-
-.emas-lp .we-stack-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  background: #141416;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  overflow: hidden;
-}
-
-.emas-lp .we-stack-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  padding: 20px 26px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
-}
-
-.emas-lp .we-stack-row:last-child {
-  border-bottom: 0;
-}
-
-.emas-lp .we-stack-left {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  min-width: 0;
-  text-align: left;
-}
-
-.emas-lp .we-stack-check {
-  width: 22px;
-  height: 22px;
-  border-radius: 6px;
-  background: rgba(225, 8, 126, 0.16);
-  border: 1px solid rgba(225, 8, 126, 0.42);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex: 0 0 auto;
-}
-
-.emas-lp .we-stack-check svg {
-  width: 13px;
-  height: 13px;
-}
-
-.emas-lp .we-stack-item {
-  font-size: 16px;
-  line-height: 1.45;
-  color: var(--text);
-}
-
-.emas-lp .we-stack-item strong {
-  color: var(--white);
-  font-weight: 600;
-}
-
-.emas-lp .we-stack-value {
-  flex: 0 0 auto;
-  font-family: "JetBrains Mono", ui-monospace, monospace;
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--muted);
-  white-space: nowrap;
-}
-
-.emas-lp .we-stack-total {
-  background: #1B1B1F;
-  border-top: 1px solid var(--line);
-}
-
-.emas-lp .we-stack-total .we-stack-item {
-  font-weight: 700;
-  color: var(--white);
-  font-size: 17px;
-}
-
-.emas-lp .we-stack-total .we-stack-value {
-  color: var(--muted);
-  font-size: 17px;
-  text-decoration: line-through;
-  text-decoration-color: var(--pink-bright);
-  text-decoration-thickness: 2px;
+  padding: 48px 48px 48px;
 }
 
 .emas-lp .we-stack-today {
-  margin: 36px auto 0;
-  padding-top: 32px;
-  border-top: 1px solid var(--line);
+  margin: 0 auto;
   text-align: center;
 }
 
@@ -1363,7 +1171,7 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
 }
 
 .emas-lp .we-faq-item {
-  background: #121213;
+  background: #0D0D0E;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   overflow: hidden;
@@ -1539,9 +1347,12 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
    RESPONSIVE BREAKPOINTS
    ========================================================= */
 @media (max-width: 960px) {
-  .emas-lp .we-wins-grid,
-  .emas-lp .we-mirror-grid,
-  .emas-lp .we-trajectory {
+  .emas-lp .we-proof-feed {
+    column-count: 2;
+    column-gap: 20px;
+  }
+
+  .emas-lp .we-mirror-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -1596,7 +1407,6 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
   }
 
   .emas-lp .we-mirror,
-  .emas-lp .we-story,
   .emas-lp .we-journey,
   .emas-lp .we-included,
   .emas-lp .we-reviews,
@@ -1615,20 +1425,23 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
     font-size: 16px;
   }
 
+  .emas-lp .we-proof-feed {
+    column-count: 1;
+  }
+
+  .emas-lp .we-proof-card {
+    margin-bottom: 18px;
+  }
+
   .emas-lp .we-mirror-grid,
-  .emas-lp .we-join-grid,
-  .emas-lp .we-trajectory,
   .emas-lp .we-included-grid,
   .emas-lp .we-bonus-grid,
-  .emas-lp .we-reviews-grid,
-  .emas-lp .we-wins-grid,
   .emas-lp .we-fit-grid {
     grid-template-columns: 1fr;
     gap: 20px;
   }
 
   .emas-lp .we-mirror-card,
-  .emas-lp .we-join-card,
   .emas-lp .we-bonus-card,
   .emas-lp .we-fit-card {
     padding: 26px 22px;
@@ -1672,20 +1485,7 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
   }
 
   .emas-lp .we-offer-inner {
-    padding: 28px 20px 32px;
-  }
-
-  .emas-lp .we-stack-row {
-    padding: 16px 16px;
-    gap: 12px;
-  }
-
-  .emas-lp .we-stack-item {
-    font-size: 14.5px;
-  }
-
-  .emas-lp .we-stack-value {
-    font-size: 14px;
+    padding: 32px 20px 32px;
   }
 
   .emas-lp .we-guarantee-box {
@@ -1724,11 +1524,9 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
   <div class="we-cohort-bar">
     <div class="we-cohort-inner">
       <span class="we-cohort-dot" aria-hidden="true"></span>
-      <span>Next Cohort Starts <span class="we-cohort-highlight">December 15</span></span>
+      <span>Next Cohort Starts <span class="we-cohort-highlight">January 2027</span></span>
       <span class="we-cohort-sep" aria-hidden="true">&middot;</span>
       <span>Capped at <span class="we-cohort-highlight">10 Spots</span></span>
-      <span class="we-cohort-sep" aria-hidden="true">&middot;</span>
-      <span>First 5 Get a <span class="we-cohort-highlight">Live 1-on-1 Revenue Audit With Will</span></span>
     </div>
   </div>
 
@@ -1746,11 +1544,11 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
           <span>Email Marketing Agency School &middot; 6-Week Growth Sprint</span>
         </div>
         <h1>
-          Add an Extra <span class="we-accent-grad">$3K&#8211;$10K/Month</span> to Your Email or Retention Agency
-          <span class="we-accent-grad">in 6 Weeks</span>
+          Add Your Next <span class="we-accent-grad">$3K–$10K/Month</span> in Recurring Agency Revenue
+          <span class="we-accent-grad">in 6 Weeks</span>, or I'll Buy It Back.
         </h1>
         <p class="we-hero-lead">
-          Stop relying on referrals and undercharging for email work. <strong>Fix your offer, raise your retainers, and install a predictable system</strong> to land clients consistently.
+          A 6-week sprint for email and retention agency owners who already have clients. <strong>Fix your offer, raise your retainers, and install a system to land clients consistently.</strong>
         </p>
       </div>
 
@@ -1769,16 +1567,142 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
 
       <div class="we-cta-block">
         <a class="we-cta" href="#checkout">
-          <span>Claim Your Spot</span>
+          <span>Apply Now</span>
           <span class="we-cta-arrow" aria-hidden="true">&rarr;</span>
         </a>
-        <p class="we-cta-note">Starts December 15 &middot; 10 spots max &middot; $999 one-time, then $199/month (cancel anytime)</p>
+        <p class="we-cta-note">Starts January 2027 &middot; 10 spots max &middot; $999 one-time, then $199/month (cancel anytime)</p>
       </div>
     </div>
   </section>
 
-  <!-- 2. THE MIRROR (THE REAL BOTTLENECK) -->
-  <section class="we-mirror we-band-solid">
+  <!-- 2. WHAT MEMBERS SAY -->
+  <section class="we-reviews we-band-solid">
+    <div class="we-wrap">
+      <div class="we-section-head">
+        <span class="we-mono-tag">Proof &amp; Results</span>
+        <h2>What Members Say</h2>
+      </div>
+
+      <div class="we-proof-feed">
+        <figure class="we-proof-card we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: two new clients from a 10% monthly referral program">
+          <div class="we-win-media">
+            <img src="https://files.leadconnectorhq.com/file/6afb16047c3b573a62802869/emas-win-01.png" alt="Community win: two new clients from a 10% monthly referral program" width="1027" height="858" loading="lazy">
+          </div>
+          <figcaption class="we-proof-caption">
+            <div class="we-proof-meta">
+              <span class="we-proof-tag">Member Win</span>
+              <span class="we-proof-zoom">Click to expand</span>
+            </div>
+            <p>Launched a 10% monthly referral program and got 2 new clients from client referrals.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="we-proof-card we-review-card">
+          <div class="we-review-stage">
+            <video
+              controls
+              playsinline
+              preload="none"
+              poster="https://files.leadconnectorhq.com/file/6af7a0f246ffbbfbd81ce36c/review-tam-le-16x9-poster.jpg"
+              src="https://files.leadconnectorhq.com/file/6af7a0f4fdf6b54fd70e85ca/review-tam-le-16x9.mp4"
+              title="Member review"
+            ></video>
+          </div>
+          <figcaption class="we-proof-caption we-proof-caption-video">
+            <div class="we-proof-meta">
+              <span class="we-proof-tag">Video Review</span>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="we-proof-card we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: doubled a client's monthly package using the upsell strategy">
+          <div class="we-win-media">
+            <img src="https://files.leadconnectorhq.com/file/6afb160738d69cb41d33d3a7/emas-win-06.png" alt="Community win: doubled a client's monthly package using the upsell strategy" width="1029" height="555" loading="lazy">
+          </div>
+          <figcaption class="we-proof-caption">
+            <div class="we-proof-meta">
+              <span class="we-proof-tag">Member Win</span>
+              <span class="we-proof-zoom">Click to expand</span>
+            </div>
+            <p>Used the upsell strategy to 2&times; a client&#8217;s monthly package on an account they thought had churned.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="we-proof-card we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: $8,500 subscription client won who was acquired by Unilever">
+          <div class="we-win-media">
+            <img src="https://files.leadconnectorhq.com/file/6afb1606893246071fc1ecec/emas-win-04.png" alt="Community win: $8,500 subscription client won who was acquired by Unilever" width="1029" height="590" loading="lazy">
+          </div>
+          <figcaption class="we-proof-caption">
+            <div class="we-proof-meta">
+              <span class="we-proof-tag">Member Win</span>
+              <span class="we-proof-zoom">Click to expand</span>
+            </div>
+            <p>Won an $8,500 subscription client that was acquired by Unilever.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="we-proof-card we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: second client in EMAS signed at $700/month for 8 campaigns">
+          <div class="we-win-media">
+            <img src="https://files.leadconnectorhq.com/file/6afb16056b9476a3ac8d0a20/emas-win-02.png" alt="Community win: second client in EMAS, first 7-figure client signed at $700/month" width="1029" height="832" loading="lazy">
+          </div>
+          <figcaption class="we-proof-caption">
+            <div class="we-proof-meta">
+              <span class="we-proof-tag">Member Win</span>
+              <span class="we-proof-zoom">Click to expand</span>
+            </div>
+            <p>Signed a second client in EMAS &#8212; their first 7-figure client at $700/month for 8 campaigns.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="we-proof-card we-review-card">
+          <div class="we-review-stage">
+            <video
+              controls
+              playsinline
+              preload="none"
+              poster="https://files.leadconnectorhq.com/file/6af7a0f3ee7b01bee2c26b8b/review-matias-quintero-16x9-poster.jpg"
+              src="https://files.leadconnectorhq.com/file/6af7a0f5fdf6b54fd70e8600/review-matias-quintero-16x9.mp4"
+              title="Member review"
+            ></video>
+          </div>
+          <figcaption class="we-proof-caption we-proof-caption-video">
+            <div class="we-proof-meta">
+              <span class="we-proof-tag">Video Review</span>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="we-proof-card we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: booked a call with a Dream 100 client">
+          <div class="we-win-media">
+            <img src="https://files.leadconnectorhq.com/file/6afb1606fdf6b54fd76d90a3/emas-win-03.png" alt="Community win: booked a call with a Dream 100 client" width="1027" height="838" loading="lazy">
+          </div>
+          <figcaption class="we-proof-caption">
+            <div class="we-proof-meta">
+              <span class="we-proof-tag">Member Win</span>
+              <span class="we-proof-zoom">Click to expand</span>
+            </div>
+            <p>Booked a call with a Dream 100 client while starting their agency full-time.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="we-proof-card we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: upsold a client to $2,000/month">
+          <div class="we-win-media">
+            <img src="https://files.leadconnectorhq.com/file/6afb16076223b8139d5eaba3/emas-win-05.png" alt="Community win: upsold a client to $2,000/month" width="1029" height="790" loading="lazy">
+          </div>
+          <figcaption class="we-proof-caption">
+            <div class="we-proof-meta">
+              <span class="we-proof-tag">Member Win</span>
+              <span class="we-proof-zoom">Click to expand</span>
+            </div>
+            <p>Upsold a client to $2,000/month and converted a past 60-day flow buildout client into monthly campaigns.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. THE MIRROR (THE REAL BOTTLENECK) -->
+  <section class="we-mirror we-band-dark">
     <div class="we-wrap">
       <div class="we-section-head">
         <span class="we-mono-tag">The Real Bottleneck</span>
@@ -1810,98 +1734,6 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
 
       <div class="we-callout-bar">
         <p>The goal of the 6-week sprint is simple: add your next <span class="we-pink-num">$3K&#8211;$10K/month</span> in recurring agency revenue &#8212; starting with the fastest wins first.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3. HERE'S WHAT YOU'RE JOINING -->
-  <section class="we-story we-band-dark">
-    <div class="we-wrap">
-      <div class="we-section-head">
-        <span class="we-mono-tag">Inside EMAS</span>
-        <h2>Here&#8217;s what you&#8217;re joining</h2>
-        <p class="we-subhead">
-          <strong>Email Marketing Agency School</strong> is a private cohort-based sprint and community for email and retention agency owners. You join, you get access, and we go to work.
-        </p>
-      </div>
-
-      <div class="we-join-grid">
-        <article class="we-join-card we-join-card-accent">
-          <div class="we-join-card-top">
-            <div class="we-join-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#FF3BA3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M16 21v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V21"></path>
-                <circle cx="8" cy="7" r="3"></circle>
-                <path d="M22 21v-1.5a4 4 0 0 0-3-3.87"></path>
-                <path d="M16 3.13a3 3 0 0 1 0 5.74"></path>
-              </svg>
-            </div>
-            <span class="we-card-label">01 &middot; Community</span>
-          </div>
-          <h3>The community on Skool</h3>
-          <p>A private room of active email and retention agency owners sharing real audits, outreach wins, and pricing breakdowns.</p>
-        </article>
-
-        <article class="we-join-card">
-          <div class="we-join-card-top">
-            <div class="we-join-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#FF3BA3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="6" width="13" height="12" rx="2"></rect>
-                <path d="M15 10l7-4v12l-7-4z"></path>
-              </svg>
-            </div>
-            <span class="we-card-label">02 &middot; Weekly Calls</span>
-          </div>
-          <h3>Live group coaching calls</h3>
-          <p>Show up each week, bring your audits, proposals, or pipeline, and get direct feedback on the deals right in front of you.</p>
-        </article>
-
-        <article class="we-join-card">
-          <div class="we-join-card-top">
-            <div class="we-join-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#FF3BA3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M8 6H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-2"></path>
-                <rect x="8" y="2" width="12" height="16" rx="2"></rect>
-                <path d="M12 7h4M12 11h4M12 15h3"></path>
-              </svg>
-            </div>
-            <span class="we-card-label">03 &middot; Playbook</span>
-          </div>
-          <h3>The course, SOPs, and templates</h3>
-          <p>Every training, audit deck, sales script, and delivery checklist I used to scale FlowCandy to seven figures and beyond.</p>
-        </article>
-
-        <article class="we-join-card we-join-card-accent">
-          <div class="we-join-card-top">
-            <div class="we-join-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#FF3BA3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 12a8 8 0 0 1-8 8H7l-4 3V12a8 8 0 1 1 18 0z"></path>
-              </svg>
-            </div>
-            <span class="we-card-label">04 &middot; Direct Access</span>
-          </div>
-          <h3>Direct DMs with me</h3>
-          <p>Message me directly when you&#8217;re pricing a retainer, sending a follow-up, or prepping a sales call so you never stall out.</p>
-        </article>
-      </div>
-
-      <!-- First -> Next -> Then Progression -->
-      <div class="we-trajectory">
-        <article class="we-traj-step">
-          <span class="we-traj-kicker">First &middot; Weeks 1&#8211;6</span>
-          <h3>Add Your Next $3K&#8211;$10K/Month</h3>
-          <p>Unlock fast revenue from warm contacts, past leads, and current clients while closing bigger retainers.</p>
-        </article>
-        <article class="we-traj-step">
-          <span class="we-traj-kicker">Next &middot; Momentum</span>
-          <h3>Predictable Leads &amp; Team Delivery</h3>
-          <p>Premium leads coming in every week, higher-ticket clients closing every month, and delivery handled by your team.</p>
-        </article>
-        <article class="we-traj-step">
-          <span class="we-traj-kicker">Then &middot; Scale</span>
-          <h3>$100K/Month Agency Without You</h3>
-          <p>A high-margin email and retention agency with real SOPs, A-players, and freedom over your calendar.</p>
-        </article>
       </div>
     </div>
   </section>
@@ -1947,10 +1779,10 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
       <div class="we-journey-cta">
         <div class="we-cta-block">
           <a class="we-cta" href="#checkout">
-            <span>Claim Your Spot</span>
+            <span>Apply Now</span>
             <span class="we-cta-arrow" aria-hidden="true">&rarr;</span>
           </a>
-          <p class="we-cta-note">Starts December 15 &middot; 10 spots max &middot; $999 one-time, then $199/month (cancel anytime)</p>
+          <p class="we-cta-note">Starts January 2027 &middot; 10 spots max &middot; $999 one-time, then $199/month (cancel anytime)</p>
         </div>
       </div>
     </div>
@@ -2006,88 +1838,19 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
         </figure>
       </div>
 
-      <!-- Sprint Bonuses -->
+      <!-- Sprint Bonus -->
       <div class="we-bonus-grid">
         <article class="we-bonus-card">
           <span class="we-bonus-badge">Included Bonus</span>
           <h3>The High-Ticket Client Playbook</h3>
           <p>Copy-and-paste upsell, re-win, referral, and 9-word follow-up scripts &#8212; plus the Revenue Audit template you can customize and send in Week 1.</p>
         </article>
-
-        <article class="we-bonus-card">
-          <span class="we-bonus-badge">Fast-Action Bonus &middot; First 5 Spots</span>
-          <h3>Live 15-Min 1-on-1 Revenue Audit With Will</h3>
-          <p>The first 5 agency owners to claim a spot in the Dec 15 cohort get a live 1-on-1 audit with me to map out your fastest path to an extra $3K&#8211;$10K/month.</p>
-        </article>
       </div>
     </div>
   </section>
 
-  <!-- 6. WHAT MEMBERS SAY -->
-  <section class="we-reviews we-band-solid">
-    <div class="we-wrap">
-      <div class="we-section-head">
-        <span class="we-mono-tag">Proof &amp; Results</span>
-        <h2>What Members Say</h2>
-      </div>
-
-      <div class="we-reviews-grid">
-        <figure class="we-review-card">
-          <div class="we-review-stage">
-            <video
-              controls
-              playsinline
-              preload="none"
-              poster="https://files.leadconnectorhq.com/file/6af7a0f246ffbbfbd81ce36c/review-tam-le-16x9-poster.jpg"
-              src="https://files.leadconnectorhq.com/file/6af7a0f4fdf6b54fd70e85ca/review-tam-le-16x9.mp4"
-              title="Member review"
-            ></video>
-          </div>
-        </figure>
-
-        <figure class="we-review-card">
-          <div class="we-review-stage">
-            <video
-              controls
-              playsinline
-              preload="none"
-              poster="https://files.leadconnectorhq.com/file/6af7a0f3ee7b01bee2c26b8b/review-matias-quintero-16x9-poster.jpg"
-              src="https://files.leadconnectorhq.com/file/6af7a0f5fdf6b54fd70e8600/review-matias-quintero-16x9.mp4"
-              title="Member review"
-            ></video>
-          </div>
-        </figure>
-      </div>
-
-      <div class="we-wins-divider">
-        <span>Member Wins Inside Skool</span>
-      </div>
-
-      <div class="we-wins-grid">
-        <figure class="we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: two new clients from a referral program">
-          <img src="https://files.leadconnectorhq.com/file/6afb16047c3b573a62802869/emas-win-01.png" alt="Community win: two new clients from a referral program" width="1027" height="858" loading="lazy">
-        </figure>
-        <figure class="we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: a new client signed at $700/month">
-          <img src="https://files.leadconnectorhq.com/file/6afb16056b9476a3ac8d0a20/emas-win-02.png" alt="Community win: a new client signed at $700/month" width="1029" height="832" loading="lazy">
-        </figure>
-        <figure class="we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: booked a call with a Dream 100 client">
-          <img src="https://files.leadconnectorhq.com/file/6afb1606fdf6b54fd76d90a3/emas-win-03.png" alt="Community win: booked a call with a Dream 100 client" width="1027" height="838" loading="lazy">
-        </figure>
-        <figure class="we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: an $8,500 client later acquired by Unilever">
-          <img src="https://files.leadconnectorhq.com/file/6afb1606893246071fc1ecec/emas-win-04.png" alt="Community win: an $8,500 client later acquired by Unilever" width="1029" height="590" loading="lazy">
-        </figure>
-        <figure class="we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: a client upsold to $2k/month">
-          <img src="https://files.leadconnectorhq.com/file/6afb16076223b8139d5eaba3/emas-win-05.png" alt="Community win: a client upsold to $2k/month" width="1029" height="790" loading="lazy">
-        </figure>
-        <figure class="we-win-card" tabindex="0" role="button" aria-label="Expand win screenshot: a client monthly package doubled">
-          <img src="https://files.leadconnectorhq.com/file/6afb160738d69cb41d33d3a7/emas-win-06.png" alt="Community win: a client monthly package doubled" width="1029" height="555" loading="lazy">
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- 7. WHO THIS IS FOR / NOT FOR -->
-  <section class="we-fit we-band-dark">
+  <!-- 6. WHO THIS IS FOR / NOT FOR -->
+  <section class="we-fit we-band-solid">
     <div class="we-wrap">
       <div class="we-section-head">
         <span class="we-mono-tag">Right Fit</span>
@@ -2139,82 +1902,13 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
     </div>
   </section>
 
-  <!-- 8. HERE'S EVERYTHING YOU GET (Value Stack + Offer Box + Buy-Back Guarantee) -->
-  <section class="we-stack we-band-solid" id="offer">
+  <!-- 7. OFFER BOX + BUY-BACK GUARANTEE -->
+  <section class="we-stack we-band-dark" id="offer">
     <div class="we-wrap">
-      <div class="we-section-head">
-        <span class="we-mono-tag">December 15 Cohort</span>
-        <h2>Here&#8217;s everything you get</h2>
-        <p class="we-subhead">One focused 6-week Growth Sprint capped at 10 agency owners. Here&#8217;s everything included.</p>
-      </div>
-
       <div class="we-offer-box">
         <div class="we-offer-inner">
-          <ul class="we-stack-list">
-            <li class="we-stack-row">
-              <div class="we-stack-left">
-                <span class="we-stack-check" aria-hidden="true">
-                  <svg viewBox="0 0 16 16" fill="none" stroke="#FF3BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.4l3 3 6.6-6.8"/></svg>
-                </span>
-                <span class="we-stack-item"><strong>The 6-Week EMAS Growth Sprint:</strong> full course, SOPs, templates, and video trainings</span>
-              </div>
-              <span class="we-stack-value">$1,997</span>
-            </li>
-            <li class="we-stack-row">
-              <div class="we-stack-left">
-                <span class="we-stack-check" aria-hidden="true">
-                  <svg viewBox="0 0 16 16" fill="none" stroke="#FF3BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.4l3 3 6.6-6.8"/></svg>
-                </span>
-                <span class="we-stack-item"><strong>Direct DMs with Will</strong> throughout the sprint for pricing, deal &amp; pipeline feedback</span>
-              </div>
-              <span class="we-stack-value">$1,497</span>
-            </li>
-            <li class="we-stack-row">
-              <div class="we-stack-left">
-                <span class="we-stack-check" aria-hidden="true">
-                  <svg viewBox="0 0 16 16" fill="none" stroke="#FF3BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.4l3 3 6.6-6.8"/></svg>
-                </span>
-                <span class="we-stack-item"><strong>Weekly live group coaching calls</strong> (all recorded)</span>
-              </div>
-              <span class="we-stack-value">$997</span>
-            </li>
-            <li class="we-stack-row">
-              <div class="we-stack-left">
-                <span class="we-stack-check" aria-hidden="true">
-                  <svg viewBox="0 0 16 16" fill="none" stroke="#FF3BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.4l3 3 6.6-6.8"/></svg>
-                </span>
-                <span class="we-stack-item"><strong>Bonus &#8212; The High-Ticket Client Playbook:</strong> upsell, re-win, referral &amp; 9-word follow-up scripts + Revenue Audit template</span>
-              </div>
-              <span class="we-stack-value">$797</span>
-            </li>
-            <li class="we-stack-row">
-              <div class="we-stack-left">
-                <span class="we-stack-check" aria-hidden="true">
-                  <svg viewBox="0 0 16 16" fill="none" stroke="#FF3BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.4l3 3 6.6-6.8"/></svg>
-                </span>
-                <span class="we-stack-item"><strong>Access to the private EMAS Skool community</strong></span>
-              </div>
-              <span class="we-stack-value">$497</span>
-            </li>
-            <li class="we-stack-row">
-              <div class="we-stack-left">
-                <span class="we-stack-check" aria-hidden="true">
-                  <svg viewBox="0 0 16 16" fill="none" stroke="#FF3BA3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.4l3 3 6.6-6.8"/></svg>
-                </span>
-                <span class="we-stack-item"><strong>Fast-Action Bonus (First 5):</strong> Live 15-minute 1-on-1 Revenue Audit with Will</span>
-              </div>
-              <span class="we-stack-value">$500</span>
-            </li>
-            <li class="we-stack-row we-stack-total">
-              <div class="we-stack-left">
-                <span class="we-stack-item">Total value</span>
-              </div>
-              <span class="we-stack-value">$6,285</span>
-            </li>
-          </ul>
-
           <div class="we-stack-today">
-            <span class="we-stack-today-label">Dec 15 Cohort &middot; 10 Spots Max</span>
+            <span class="we-stack-today-label">January 2027 Cohort &middot; 10 Spots Max</span>
             <p class="we-stack-today-amt">$999</p>
             <p class="we-stack-split">Or 2 payments of $549 &middot; Then $199/month for the community &amp; weekly call (cancel anytime)</p>
             <p class="we-stack-roi">One single $2,500&#8211;$3,000/month retainer pays for the entire sprint 3&times; over in Month 1.</p>
@@ -2223,10 +1917,10 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
           <div class="we-stack-cta">
             <div class="we-cta-block">
               <a class="we-cta" href="#checkout">
-                <span>Claim Your Spot</span>
+                <span>Apply Now</span>
                 <span class="we-cta-arrow" aria-hidden="true">&rarr;</span>
               </a>
-              <p class="we-cta-note">Starts December 15 &middot; 10 spots max &middot; $999 one-time, then $199/month (cancel anytime)</p>
+              <p class="we-cta-note">Starts January 2027 &middot; 10 spots max &middot; $999 one-time, then $199/month (cancel anytime)</p>
             </div>
           </div>
 
@@ -2247,8 +1941,8 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
     </div>
   </section>
 
-  <!-- 9. QUESTIONS (Interactive Accordion) -->
-  <section class="we-faq we-band-dark">
+  <!-- 8. QUESTIONS (Interactive Accordion) -->
+  <section class="we-faq we-band-solid">
     <div class="we-wrap">
       <div class="we-section-head">
         <span class="we-mono-tag">FAQ</span>
@@ -2282,8 +1976,7 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
             <span class="we-faq-plus" aria-hidden="true"></span>
           </summary>
           <div class="we-faq-answer">
-            <p>A new sprint group starts on the 15th of every month and is capped at 10 agency owners so everyone gets direct feedback in DMs and on weekly calls.</p>
-            <p>The first 5 people to claim a spot in each cohort also get a live 15-minute 1-on-1 Revenue Audit with Will.</p>
+            <p>The next cohort starts in January 2027 and is capped at 10 agency owners so everyone gets direct feedback in DMs and on weekly calls.</p>
           </div>
         </details>
 
@@ -2342,8 +2035,8 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
     </div>
   </section>
 
-  <!-- 10. BRANDS WALL (No button after) -->
-  <section class="we-brands we-band-solid">
+  <!-- 9. BRANDS WALL (No button after) -->
+  <section class="we-brands we-band-dark">
     <div class="we-wrap">
       <div class="we-section-head">
         <span class="we-mono-tag">Track Record</span>
