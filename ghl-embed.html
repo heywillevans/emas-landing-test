@@ -91,7 +91,7 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
 .emas-lp h1,
 .emas-lp h2,
 .emas-lp h3,
-.emas-lp .we-stack-today-amt {
+.emas-lp .we-offer-headline {
   font-family: "Bricolage Grotesque", "Inter", sans-serif;
 }
 
@@ -337,10 +337,9 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 9px 20px;
-  border-radius: 999px;
-  background: rgba(225, 8, 126, 0.1);
-  border: 1px solid rgba(225, 8, 126, 0.36);
+  padding: 0;
+  border: 0;
+  background: transparent;
   font-family: "JetBrains Mono", ui-monospace, monospace;
   font-size: 12px;
   font-weight: 500;
@@ -348,7 +347,6 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
   text-transform: uppercase;
   color: #F7C7E0;
   margin: 0 auto 24px;
-  box-shadow: 0 0 28px rgba(225, 8, 126, 0.16);
 }
 
 .emas-lp .we-pulse-mail {
@@ -690,128 +688,6 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
 }
 
 /* =========================================================
-   SECTION 5: WHAT'S INCLUDED + BONUSES
-   ========================================================= */
-.emas-lp .we-included {
-  padding: 120px 0;
-  text-align: center;
-}
-
-.emas-lp .we-included-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px;
-  align-items: stretch;
-}
-
-.emas-lp .we-included-card {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  min-width: 0;
-  background: #121213;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-  padding: 20px;
-  text-align: left;
-  transition: transform 0.3s var(--ease), border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
-}
-
-.emas-lp .we-included-card:hover {
-  transform: translateY(-4px);
-  border-color: rgba(225, 8, 126, 0.55);
-  box-shadow: 0 20px 48px rgba(225, 8, 126, 0.14);
-}
-
-.emas-lp .we-included-media {
-  position: relative;
-  overflow: hidden;
-  border-radius: 10px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  background: #000;
-}
-
-.emas-lp .we-included-media img {
-  width: 100%;
-  height: auto;
-  transition: transform 0.45s var(--ease);
-}
-
-.emas-lp .we-included-card:hover .we-included-media img {
-  transform: scale(1.02);
-}
-
-.emas-lp .we-included-meta {
-  padding: 20px 6px 6px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  flex: 1 1 auto;
-}
-
-.emas-lp .we-included-idx {
-  font-family: "JetBrains Mono", ui-monospace, monospace;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--pink-bright);
-}
-
-.emas-lp .we-included-card p {
-  font-size: 17px;
-  color: var(--text);
-  line-height: 1.6;
-}
-
-/* Included Bonus Card */
-.emas-lp .we-bonus-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  max-width: 760px;
-  margin: 32px auto 0;
-  text-align: left;
-}
-
-.emas-lp .we-bonus-card {
-  background: linear-gradient(145deg, #160D12 0%, #101012 75%);
-  border: 1px solid rgba(225, 8, 126, 0.42);
-  border-radius: var(--radius-lg);
-  padding: 30px 32px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.emas-lp .we-bonus-badge {
-  align-self: flex-start;
-  font-family: "JetBrains Mono", ui-monospace, monospace;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--white);
-  background: var(--pink);
-  padding: 5px 11px;
-  border-radius: 6px;
-  margin-bottom: 4px;
-}
-
-.emas-lp .we-bonus-card h3 {
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  color: var(--white);
-  line-height: 1.25;
-}
-
-.emas-lp .we-bonus-card p {
-  font-size: 15.5px;
-  line-height: 1.65;
-  color: var(--muted);
-}
-
-/* =========================================================
    SECTION 2: WHAT MEMBERS SAY (Unified Social-Proof Masonry Feed)
    ========================================================= */
 .emas-lp .we-reviews {
@@ -965,7 +841,7 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
 }
 
 .emas-lp .we-fit-card {
-  background: #0D0D0E;
+  background: #121213;
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   padding: 36px;
@@ -1079,79 +955,26 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
   margin-bottom: 16px;
 }
 
-.emas-lp .we-stack-today-amt {
-  font-size: clamp(54px, 7vw, 72px);
+.emas-lp .we-offer-headline {
+  font-size: clamp(28px, 3.8vw, 40px);
   font-weight: 700;
-  letter-spacing: -0.04em;
-  line-height: 1;
-  background: linear-gradient(95deg, #FFFFFF 0%, #FFB0DC 45%, #FF3BA3 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  margin: 0;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  color: var(--white);
+  margin: 0 auto;
+  max-width: 24ch;
+  text-wrap: balance;
 }
 
-.emas-lp .we-stack-split {
+.emas-lp .we-offer-subcopy {
   margin: 14px auto 0;
-  font-size: 16px;
-  color: var(--text);
-  font-weight: 500;
-}
-
-.emas-lp .we-stack-roi {
-  margin: 10px auto 0;
-  max-width: 560px;
-  font-size: 14.5px;
+  font-size: 18px;
   color: var(--muted);
+  font-weight: 500;
 }
 
 .emas-lp .we-stack-cta {
   margin-top: 28px;
-}
-
-/* 14-Day Buy-Back Guarantee Card inside Offer Box */
-.emas-lp .we-guarantee-box {
-  margin-top: 32px;
-  padding: 22px 26px;
-  border-radius: 14px;
-  background: #141416;
-  border: 1px solid rgba(225, 8, 126, 0.34);
-  display: flex;
-  align-items: flex-start;
-  gap: 16px;
-  text-align: left;
-}
-
-.emas-lp .we-guarantee-icon {
-  width: 40px;
-  height: 40px;
-  border-radius: 10px;
-  background: rgba(225, 8, 126, 0.15);
-  border: 1px solid rgba(225, 8, 126, 0.38);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex: 0 0 auto;
-  color: var(--pink-bright);
-}
-
-.emas-lp .we-guarantee-icon svg {
-  width: 20px;
-  height: 20px;
-}
-
-.emas-lp .we-guarantee-copy h4 {
-  font-family: "Bricolage Grotesque", "Inter", sans-serif;
-  font-size: 18px;
-  font-weight: 700;
-  color: var(--white);
-  margin-bottom: 4px;
-}
-
-.emas-lp .we-guarantee-copy p {
-  font-size: 14.5px;
-  line-height: 1.6;
-  color: var(--muted);
 }
 
 /* =========================================================
@@ -1171,7 +994,7 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
 }
 
 .emas-lp .we-faq-item {
-  background: #0D0D0E;
+  background: #121213;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   overflow: hidden;
@@ -1383,7 +1206,7 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
   .emas-lp .we-eyebrow-pill {
     margin-bottom: 22px;
     font-size: 11px;
-    padding: 8px 14px;
+    padding: 0;
   }
 
   .emas-lp .we-vsl-shell {
@@ -1408,7 +1231,6 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
 
   .emas-lp .we-mirror,
   .emas-lp .we-journey,
-  .emas-lp .we-included,
   .emas-lp .we-reviews,
   .emas-lp .we-fit,
   .emas-lp .we-stack,
@@ -1434,15 +1256,12 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
   }
 
   .emas-lp .we-mirror-grid,
-  .emas-lp .we-included-grid,
-  .emas-lp .we-bonus-grid,
   .emas-lp .we-fit-grid {
     grid-template-columns: 1fr;
     gap: 20px;
   }
 
   .emas-lp .we-mirror-card,
-  .emas-lp .we-bonus-card,
   .emas-lp .we-fit-card {
     padding: 26px 22px;
   }
@@ -1486,11 +1305,6 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
 
   .emas-lp .we-offer-inner {
     padding: 32px 20px 32px;
-  }
-
-  .emas-lp .we-guarantee-box {
-    padding: 18px 18px;
-    gap: 12px;
   }
 
   .emas-lp .we-faq-item summary {
@@ -1544,8 +1358,8 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
           <span>Email Marketing Agency School &middot; 6-Week Growth Sprint</span>
         </div>
         <h1>
-          Add Your Next <span class="we-accent-grad">$3K–$10K/Month</span> in Recurring Agency Revenue
-          <span class="we-accent-grad">in 6 Weeks</span>, or I'll Buy It Back.
+          Add Your Next <span class="we-accent-grad">$3K–$10K/Month</span> in Agency Revenue
+          <span class="we-accent-grad">in 6 Weeks</span> (Or I'll Buy It Back).
         </h1>
         <p class="we-hero-lead">
           A 6-week sprint for email and retention agency owners who already have clients. <strong>Fix your offer, raise your retainers, and install a system to land clients consistently.</strong>
@@ -1570,7 +1384,6 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
           <span>Apply Now</span>
           <span class="we-cta-arrow" aria-hidden="true">&rarr;</span>
         </a>
-        <p class="we-cta-note">Starts January 2027 &middot; 10 spots max &middot; $999 one-time, then $199/month (cancel anytime)</p>
       </div>
     </div>
   </section>
@@ -1701,14 +1514,14 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
     </div>
   </section>
 
-  <!-- 3. THE MIRROR (THE REAL BOTTLENECK) -->
+  <!-- 3. THE MIRROR (DOES THIS SOUND LIKE YOU?) -->
   <section class="we-mirror we-band-dark">
     <div class="we-wrap">
       <div class="we-section-head">
-        <span class="we-mono-tag">The Real Bottleneck</span>
+        <span class="we-mono-tag">Does This Sound Like You?</span>
         <h2>You know how to grow your clients&#8217; revenue with email. You just don&#8217;t have a system to grow your own.</h2>
         <p class="we-subhead">
-          Most established email and retention freelancers don&#8217;t have a delivery problem. They have a <strong>sales, pricing, and pipeline problem</strong>.
+          Most established email and retention freelancers and agency owners are <strong>stuck working in the business</strong> and don&#8217;t have a clear path to grow it.
         </p>
       </div>
 
@@ -1782,75 +1595,13 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
             <span>Apply Now</span>
             <span class="we-cta-arrow" aria-hidden="true">&rarr;</span>
           </a>
-          <p class="we-cta-note">Starts January 2027 &middot; 10 spots max &middot; $999 one-time, then $199/month (cancel anytime)</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 5. WHAT'S INCLUDED + BONUSES -->
-  <section class="we-included we-band-dark">
-    <div class="we-wrap">
-      <div class="we-section-head">
-        <span class="we-mono-tag">Inside The Portal</span>
-        <h2>What&#8217;s Included In Email Marketing Agency School</h2>
-      </div>
-
-      <div class="we-included-grid">
-        <figure class="we-included-card">
-          <div class="we-included-media">
-            <img src="https://assets.cdn.filesafe.space/AIbFv7lPCKMCFzmtAABw/media/6a83238f255b571c8e515346.png" alt="SOPs, checklists, and agency resources including a monthly review dashboard" width="1200" height="800" loading="lazy">
-          </div>
-          <figcaption class="we-included-meta">
-            <span class="we-included-idx">01 &middot; SOPs &amp; Checklists</span>
-            <p>Get access to the SOPs, checklists, and resources I used to scale my agency to seven figures and beyond.</p>
-          </figcaption>
-        </figure>
-
-        <figure class="we-included-card">
-          <div class="we-included-media">
-            <img src="https://assets.cdn.filesafe.space/AIbFv7lPCKMCFzmtAABw/media/6a83238ff730bf01a0b0fb33.png" alt="The Path to $1,000,000 community training graphic" width="1200" height="800" loading="lazy">
-          </div>
-          <figcaption class="we-included-meta">
-            <span class="we-included-idx">02 &middot; Skool Community</span>
-            <p>Join a community of email service providers focused on growing their agencies.</p>
-          </figcaption>
-        </figure>
-
-        <figure class="we-included-card">
-          <div class="we-included-media">
-            <img src="https://assets.cdn.filesafe.space/AIbFv7lPCKMCFzmtAABw/media/6a83238f1082d648779f8607.png" alt="Training video still: Scaling Your Agency, The A Player Hiring System" width="1200" height="800" loading="lazy">
-          </div>
-          <figcaption class="we-included-meta">
-            <span class="we-included-idx">03 &middot; Video Trainings</span>
-            <p>Video trainings and resources to help you get more leads, clients, and better systems.</p>
-          </figcaption>
-        </figure>
-
-        <figure class="we-included-card">
-          <div class="we-included-media">
-            <img src="https://assets.cdn.filesafe.space/AIbFv7lPCKMCFzmtAABw/media/6a83238f1348f05552e75256.png" alt="A live group call with members on a video conference" width="1200" height="800" loading="lazy">
-          </div>
-          <figcaption class="we-included-meta">
-            <span class="we-included-idx">04 &middot; Live Group Calls</span>
-            <p>Live group calls with me where you can ask anything and get direct help on the work in front of you.</p>
-          </figcaption>
-        </figure>
-      </div>
-
-      <!-- Sprint Bonus -->
-      <div class="we-bonus-grid">
-        <article class="we-bonus-card">
-          <span class="we-bonus-badge">Included Bonus</span>
-          <h3>The High-Ticket Client Playbook</h3>
-          <p>Copy-and-paste upsell, re-win, referral, and 9-word follow-up scripts &#8212; plus the Revenue Audit template you can customize and send in Week 1.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 6. WHO THIS IS FOR / NOT FOR -->
-  <section class="we-fit we-band-solid">
+  <!-- 5. WHO THIS IS FOR / NOT FOR -->
+  <section class="we-fit we-band-dark">
     <div class="we-wrap">
       <div class="we-section-head">
         <span class="we-mono-tag">Right Fit</span>
@@ -1902,16 +1653,15 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
     </div>
   </section>
 
-  <!-- 7. OFFER BOX + BUY-BACK GUARANTEE -->
-  <section class="we-stack we-band-dark" id="offer">
+  <!-- 6. FINAL CTA -->
+  <section class="we-stack we-band-solid" id="offer">
     <div class="we-wrap">
       <div class="we-offer-box">
         <div class="we-offer-inner">
           <div class="we-stack-today">
-            <span class="we-stack-today-label">January 2027 Cohort &middot; 10 Spots Max</span>
-            <p class="we-stack-today-amt">$999</p>
-            <p class="we-stack-split">Or 2 payments of $549 &middot; Then $199/month for the community &amp; weekly call (cancel anytime)</p>
-            <p class="we-stack-roi">One single $2,500&#8211;$3,000/month retainer pays for the entire sprint 3&times; over in Month 1.</p>
+            <span class="we-stack-today-label">January 2027 Cohort</span>
+            <p class="we-offer-headline">Applications close at the end of December.</p>
+            <p class="we-offer-subcopy">Very limited spaces.</p>
           </div>
 
           <div class="we-stack-cta">
@@ -1920,20 +1670,6 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
                 <span>Apply Now</span>
                 <span class="we-cta-arrow" aria-hidden="true">&rarr;</span>
               </a>
-              <p class="we-cta-note">Starts January 2027 &middot; 10 spots max &middot; $999 one-time, then $199/month (cancel anytime)</p>
-            </div>
-          </div>
-
-          <div class="we-guarantee-box">
-            <div class="we-guarantee-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                <path d="M9 12l2 2 4-4"></path>
-              </svg>
-            </div>
-            <div class="we-guarantee-copy">
-              <h4>14-Day Buy-Back Guarantee</h4>
-              <p>Take two full weeks inside the sprint, the scripts, the community, and the live calls. If you&#8217;re not over the moon in love with it, I&#8217;ll buy it back from you. Full refund, no questions asked.</p>
             </div>
           </div>
         </div>
@@ -1941,8 +1677,8 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
     </div>
   </section>
 
-  <!-- 8. QUESTIONS (Interactive Accordion) -->
-  <section class="we-faq we-band-solid">
+  <!-- 7. QUESTIONS (Interactive Accordion) -->
+  <section class="we-faq we-band-dark">
     <div class="we-wrap">
       <div class="we-section-head">
         <span class="we-mono-tag">FAQ</span>
@@ -2035,8 +1771,8 @@ body:has(.emas-lp) .hl-custom-html:has(.emas-lp) {
     </div>
   </section>
 
-  <!-- 9. BRANDS WALL (No button after) -->
-  <section class="we-brands we-band-dark">
+  <!-- 8. BRANDS WALL (No button after) -->
+  <section class="we-brands we-band-solid">
     <div class="we-wrap">
       <div class="we-section-head">
         <span class="we-mono-tag">Track Record</span>
